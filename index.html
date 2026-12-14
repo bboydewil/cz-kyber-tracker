@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kybernetické útoky v Česku: přehled</title>
+<meta name="claude:search" content="Srozumitelný veřejný přehled kybernetických útoků a úniků dat v Česku od listopadu 2026, aktualizovaný každé 3 hodiny. Kdo byl zasažen, co uniklo, jestli služby fungují a co dělat. Klidná veřejná nástěnka v tmavě tyrkysových a mátových barvách.">
+<meta name="description" content="Kybernetické útoky a úniky dat v Česku od listopadu 2026 na jednom místě: kdo byl zasažen, co uniklo a co dělat. Aktualizováno každé 3 hodiny.">
+<link rel="canonical" href="https://kyber.pavelchmelar.cz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pavel Chmelar · Kyber výstrahy">
+<meta property="og:title" content="Kybernetické útoky v Česku: klidný přehled na jednom místě">
+<meta property="og:description" content="Kdo byl zasažen, co uniklo a co dělat. Útoky a úniky dat v Česku od listopadu, aktualizováno každé 3 hodiny.">
+<meta property="og:url" content="https://kyber.pavelchmelar.cz/">
+<meta property="og:image" content="https://kyber.pavelchmelar.cz/og-image.png">
+<meta property="og:image:secure_url" content="https://kyber.pavelchmelar.cz/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Přehled kybernetických útoků v Česku od Pavla Chmelara">
+<meta property="og:locale" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect x=%2214%22 y=%2262%22 width=%2224%22 height=%2224%22 rx=%225%22 fill=%22%23018076%22/%3E%3Crect x=%2238%22 y=%2238%22 width=%2224%22 height=%2224%22 rx=%225%22 fill=%22%23018076%22/%3E%3Crect x=%2262%22 y=%2214%22 width=%2224%22 height=%2224%22 rx=%225%22 fill=%22%233DE8C9%22/%3E%3C/svg%3E">
+<style>
+/* VOICE: klidné veřejné upozornění; jednoduchá čeština, bez žargonu, praktické další kroky.
+   Same design system as cyber.pavelchmelar.com.au (ink #0C2B35, mint #2DD4BF, gradient, Inter). One quiet static services section (Czech), no other sales elements. */
+:root{color-scheme:light dark;--ink:#0C2B35;--ink-deep:#081f27;--mint:#2DD4BF;--g2:#37ab9c;--grad:linear-gradient(100deg,#1fb284 0%,#37ab9c 40%,#3c82be 100%);--teal:light-dark(#0f857a,#2DD4BF);--mist:light-dark(#D1F2F1,#123c47);--bg:light-dark(#fff,#071f27);--tx:light-dark(#0A2322,#e3eeee);--gr:light-dark(#5f6b6b,#9fb3b3);--rule:light-dark(#cfe3e2,#1d4451);--red:#B42318;--alert:#FF8A5C;--card:light-dark(#F4F6F7,#0f2f39);--cardb:light-dark(#E3E8EA,#1d4451)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+.eyeb{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--g2)}
+.gbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:15px;padding:14px 26px;min-height:48px;border-radius:999px;border:0;cursor:pointer;color:#fff;background:var(--grad);background-size:160% 160%;box-shadow:0 8px 24px -8px rgba(31,178,132,.55);text-decoration:none;transition:.25s ease;font-family:inherit}
+.gbtn:hover{background-position:100% 0;transform:translateY(-2px);box-shadow:0 14px 30px -8px rgba(60,130,190,.6)}
+.gbtn:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+a{color:var(--teal);text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--ink);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:16px;letter-spacing:.12em;color:#fff;text-transform:uppercase}
+.logo svg{height:26px;width:auto;display:block}
+.logo:hover span:not(.eyeb){color:var(--mint)}
+.logo:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:4px}
+.logo .eyeb{font-size:12px;letter-spacing:.18em;margin-left:4px}
+.top a.gbtn{padding:10px 20px;min-height:42px;font-size:14.5px}
+.hero h1{font-size:clamp(36px,5.6vw,58px);font-weight:800;max-width:18ch}
+.sub{margin:16px 0 0;display:block}
+.lede{color:rgba(255,255,255,.82);max-width:60ch;margin:16px 0 0;font-size:17px}
+.check{margin-top:26px;max-width:620px}
+.check label{display:block;font-weight:600;margin-bottom:8px}
+.check input{width:100%;font-size:17px;font-family:inherit;min-height:54px;padding:0 18px;border-radius:10px;border:2px solid var(--mint);background:#fff;color:#0A2322}
+.check input:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.hint{font-size:14px;color:#D9D9D9;margin-top:8px;min-height:1.5em}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:30px}
+.fig{border-left:3px solid var(--alert);padding:4px 0 4px 14px}
+.fig b{display:block;font-size:clamp(30px,4vw,40px);font-weight:700;color:var(--alert);white-space:nowrap}
+.fig span{font-size:14px;color:#D9D9D9}
+.upd{font-size:13px;color:#9fb3b3;margin-top:22px}
+.hg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lat{background:rgba(255,255,255,.05);border:1px solid rgba(60,232,201,.35);border-radius:10px;padding:16px 18px}
+.lat .eb{color:var(--mint)}
+.lat ol{list-style:none;margin:6px 0 0;padding:0}
+.lat li{border-top:1px solid rgba(255,255,255,.12)}
+.lat button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;cursor:pointer;min-height:44px}
+.lat button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.lat .o{font-weight:600;color:#fff}.lat .d{font-size:13px;color:#9fb3b3;grid-column:1}
+.lat .x{grid-row:1/3;grid-column:2;align-self:center;font-size:12px;font-weight:700;padding:3px 9px;border-radius:12px;white-space:nowrap}
+.x.s-down{background:var(--red);color:#fff}.x.s-disrupted{background:#FEF0C7;color:#7A2E0E}.x.s-operating{border:1px solid var(--mint);color:var(--mint)}.x.s-unclear{border:1px dashed #9fb3b3;color:#9fb3b3}
+@media(max-width:860px){.hg{grid-template-columns:1fr}}
+@media(max-width:520px){.top a.gbtn{display:none}.logo{white-space:nowrap;font-size:14px;letter-spacing:.1em}.logo .eyeb{font-size:11px}}
+
+.lst h2,.prot h2{font-size:clamp(28px,4vw,40px);font-weight:800;color:light-dark(var(--ink),#fff);margin:8px 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{font-weight:600;font-size:15px;font-family:inherit;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--rule);background:var(--bg);color:var(--tx);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.cnt{font-size:14px;color:var(--gr);margin:0 0 12px}
+.grid{border:1px solid var(--cardb);border-radius:10px;overflow:hidden;background:var(--bg)}
+.thead,.card>summary{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1.3fr) 92px 160px 18px;gap:14px;align-items:center}
+.thead{padding:10px 16px 10px 20px;background:var(--card);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gr)}
+.card{border-top:1px solid var(--cardb);border-left:4px solid var(--gr);scroll-margin-top:16px}
+.card.k-down{border-left-color:var(--red)}.card.k-disrupted{border-left-color:#F79009}.card.k-operating{border-left-color:var(--teal)}
+.card[open]{background:var(--card)}
+.card>summary{list-style:none;cursor:pointer;padding:12px 16px;min-height:52px}
+.card>summary:hover{background:var(--card)}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.card h3{font-size:15.5px;font-weight:700;color:light-dark(var(--ink),#fff);line-height:1.3}
+.unc{display:inline-block;margin-top:3px;font-size:11.5px;font-weight:700;color:light-dark(#7A2E0E,#FBC88A);background:light-dark(#FEF0C7,rgba(247,144,9,.15));border-radius:6px;padding:1px 7px}
+.c-sec,.c-date{font-size:14px;color:var(--gr)}.c-date{white-space:nowrap}
+.chev{width:10px;height:10px;border-right:2px solid var(--gr);border-bottom:2px solid var(--gr);transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+.card[open] .chev{transform:rotate(-135deg);margin-top:4px}
+.st{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:12px;white-space:nowrap;justify-self:start;background:var(--bg)}
+.s-down{background:var(--red);color:#fff}.s-disrupted{background:#FEF0C7;color:#7A2E0E;border:1px solid #F79009}.s-operating{color:var(--teal);border:1px solid var(--teal)}.s-unclear{color:var(--gr);border:1px dashed var(--gr)}
+.lead{margin:0;font-size:15px}
+.allbtn{display:flex;justify-content:center;padding:14px;border-top:1px solid var(--cardb)}
+@media(max-width:640px){.thead{display:none}.card>summary{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"o s" "m m";gap:4px 10px}.c-org{grid-area:o}.st{grid-area:s;justify-self:end}.c-sec{grid-area:m;font-size:13px}.c-date,.chev{display:none}.c-sec::after{content:attr(data-d)}}
+.body{padding:4px 20px 20px;display:flex;flex-direction:column;gap:10px;font-size:14.5px;max-width:860px}
+.eb{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--teal);text-transform:uppercase;margin:0 0 2px}
+.body p{margin:0}
+.todo{margin:0;padding-left:18px}.todo li{margin:3px 0}
+.src{font-size:12.5px;color:var(--gr);display:flex;flex-wrap:wrap;gap:4px 12px;max-width:100%}.src a{overflow-wrap:anywhere}
+.claim{font-size:12.5px;color:var(--gr);font-style:normal}
+.empty{padding:24px;border:1px dashed var(--rule);border-radius:6px;text-align:center;color:var(--gr)}
+
+.prot{background:light-dark(#f4fbfb,#0a2730)}
+.ck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px 32px;list-style:none;padding:0;margin:0}
+.ck li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.ck i{width:24px;height:24px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-style:normal;color:var(--ink);font-weight:700;font-size:14px}
+.ck b{display:block}
+.help{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15px}
+.help b{color:var(--teal)}
+.hibp{margin-top:20px;padding:14px 18px;background:light-dark(#E8EEF0,#12343f);border:1px solid light-dark(#D5DEE2,#1d4451);border-radius:10px;font-size:15px}
+.hibp b{color:light-dark(var(--ink),#fff)}
+.tipw{position:relative;display:inline}
+.tip{all:unset;cursor:help;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;color:var(--teal);font-weight:600}
+.tip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.pop{display:none;position:absolute;left:0;bottom:calc(100% + 8px);z-index:20;width:min(300px,80vw);background:var(--ink);color:#D9D9D9;border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.6;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.pop b{display:block;color:var(--mint);margin-bottom:4px}.pop a{color:#fff;font-weight:600}.pop small{display:block;margin-top:6px;color:#9fb3b3;font-size:12px}
+.tipw:hover .pop,.tipw:focus-within .pop,.tipw.on .pop{display:block}
+
+.tipbox{margin-top:22px;padding:18px 22px;background:light-dark(#E8EEF0,#12343f);border:1px solid light-dark(#C9D4D9,#24505e);border-left:4px solid var(--teal);border-radius:10px}
+.tiprow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 28px}
+.tiprow p{margin:0;flex:1 1 380px;font-size:15.5px}
+.tipbox b{color:light-dark(var(--ink),#fff)}
+.tipbox form{display:flex;flex-direction:column;gap:12px;margin-top:18px;max-width:760px}
+.tipbox form p{margin:0}
+.tipbox label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14.5px}
+.tipbox input,.tipbox textarea{font:inherit;font-weight:400;padding:10px 12px;border-radius:8px;border:1px solid var(--cardb);background:var(--bg);color:var(--tx);min-height:44px}
+.tipbox input:focus-visible,.tipbox textarea:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.tipbox .gbtn{align-self:flex-start}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#tipmsg:empty{display:none}#tipmsg{font-weight:600;color:var(--teal);margin:12px 0 0}
+.svc{background:var(--ink);color:#fff}
+.svc h2{font-size:clamp(28px,4vw,40px);font-weight:800;color:#fff;margin:8px 0 12px}
+.svl{color:rgba(255,255,255,.82);max-width:64ch;margin:0 0 22px;font-size:16.5px}
+.svg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-bottom:24px}
+.svg div{background:rgba(255,255,255,.05);border:1px solid rgba(60,232,201,.35);border-radius:10px;padding:16px 18px;font-size:15px;color:#D9D9D9}
+.svg b{display:block;color:var(--mint);font-size:16px;margin-bottom:4px}
+.svc .row{display:flex;justify-content:center;margin-top:8px}
+.svc .row a:not(.gbtn){color:var(--mint)}
+footer{background:var(--ink-deep);color:rgba(255,255,255,.6);font-size:12.5px;text-align:center}
+footer .s{max-width:820px;margin:10px auto 0}
+footer a{color:var(--mint)}
+.ver{margin:14px auto 0;font-size:11.5px;color:rgba(255,255,255,.4);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.fl{letter-spacing:.08em;line-height:1.9}.fl .sep{color:var(--g2);margin:0 8px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+  <div class="top"><a class="logo" href="https://pavelchmelar.com.au" title="Pavel Chmelar, IT a kybernetická bezpečnost"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="62" width="24" height="24" rx="5" fill="#D1F2F1"/><rect x="38" y="38" width="24" height="24" rx="5" fill="#D1F2F1"/><rect x="62" y="14" width="24" height="24" rx="5" fill="#3DE8C9"/></svg><span>Pavel Chmelar</span><span class="eyeb">Kyber výstrahy</span></a><a class="gbtn" href="#protect">Jak se chránit</a></div>
+  <div class="hg"><div>
+  <h1>Kybernetické útoky v Česku</h1>
+  <p class="sub eyeb">Kdo byl zasažen · co uniklo · co dělat</p>
+  <p class="lede" id="lede"></p>
+  <div class="check">
+    <label for="q">Zkontrolujte firmu nebo úřad, se kterým jednáte</label>
+    <input id="q" type="search" placeholder="např. ministerstvo vnitra, dm, Univerzita Karlova" autocomplete="off">
+    <div class="hint" id="hint" aria-live="polite"></div>
+  </div>
+  </div>
+  <aside class="lat" aria-label="Nejnovější výstrahy"><p class="eb">Nejnovější výstrahy</p><ol id="lat"></ol></aside>
+  </div>
+  <div class="figs" id="figs"></div>
+  <p class="upd" id="upd"></p>
+</div></header>
+
+<section class="band lst" id="incidents"><div class="wrap">
+  <div class="eyeb">Živý přehled</div>
+  <h2>Nedávné útoky a úniky dat</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filtr"></div>
+  <p class="cnt" id="cnt"></p>
+  <div class="grid" role="table" aria-label="Incidenty"><div class="thead" aria-hidden="true"><span>Organizace</span><span>Oblast</span><span>Oznámeno</span><span>Stav služeb</span><span></span></div><div id="cards"></div><div class="allbtn" id="allwrap" hidden><button type="button" class="chip" id="allbtn"></button></div></div>
+  <div class="tipbox">
+    <div class="tiprow"><p><b>Víte o útoku nebo úniku dat, který tu chybí?</b> Přišlo vám oznámení o úniku od české firmy nebo úřadu? Dejte nám vědět. Každý tip před zveřejněním ověříme.</p>
+    <button type="button" class="gbtn" id="tipopen" aria-expanded="false" aria-controls="tipform">Poslat tip</button></div>
+    <form id="tipform" hidden>
+      <label>Firma nebo úřad<input name="organizace" required maxlength="200"></label>
+      <label>Co se stalo? Případně odkaz na zdroj<textarea name="popis" rows="4" required maxlength="3000"></textarea></label>
+      <label>Váš e-mail (nepovinné, jen kdybychom se potřebovali doptat)<input name="email" type="email" autocomplete="email" maxlength="200"></label>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <button type="submit" class="gbtn">Odeslat tip</button>
+      <p class="claim">Údaje použijeme jen k ověření tipu. Vaše jméno ani e-mail nikde nezveřejňujeme.</p>
+    </form>
+    <p id="tipmsg" role="status" aria-live="polite"></p>
+  </div>
+</div></section>
+
+<section class="band prot" id="protect"><div class="wrap">
+  <div class="eyeb">Buďte v bezpečí</div>
+  <h2>Jak se chránit po úniku dat</h2>
+  <ul class="ck">
+    <li><i>✓</i><div><b>Počítejte s přesvědčivými podvody</b>Podvodníci používají uniklá jména, adresy a čísla objednávek, aby zněli důvěryhodně. Zavěste a zavolejte firmě na číslo z jejího oficiálního webu.</div></li>
+    <li><i>✓</i><div><b>Nikdy nepřevádějte peníze na „bezpečný účet“</b>Banka, policie ani ČNB vás o to nikdy nepožádají. Kdo to chce, je podvodník, i když volá z čísla, které vypadá jako bankovní.</div></li>
+    <li><i>✓</i><div><b>Změňte hesla, která používáte víckrát</b>Když unikne heslo z jednoho webu, jsou v ohrožení všechny účty se stejným heslem. <span class="tipw"><button type="button" class="tip" aria-expanded="false" aria-controls="pmtip">Správce hesel</button><span class="pop" id="pmtip" role="tooltip"><b>Ověřené možnosti</b><a href="https://proton.me/pass" target="_blank" rel="noopener">Proton Pass</a> švýcarský, důraz na soukromí, verze zdarma<br><a href="https://1password.com" target="_blank" rel="noopener">1Password</a> pohodlný, vhodný pro rodiny i firmy<br><a href="https://bitwarden.com" target="_blank" rel="noopener">Bitwarden</a> open source, štědrá verze zdarma<small>Nezávislé tipy, žádné placené odkazy.</small></span></span> vytvoří a zapamatuje si pro každý web jiné.</div></li>
+    <li><i>✓</i><div><b>Zapněte dvoufázové ověření</b>Kromě hesla ještě kód z aplikace nebo SMS. Začněte e-mailem, bankovnictvím a sociálními sítěmi; aplikace je bezpečnější než SMS.</div></li>
+    <li><i>✓</i><div><b>Neklikejte na odkazy ve zprávách „opravte si účet“</b>Otevřete aplikaci nebo web firmy sami. Totéž platí pro SMS o nezaplaceném parkování či zásilce.</div></li>
+    <li><i>✓</i><div><b>Hlídejte si výpisy z účtu a karty</b>Cokoli podezřelého hned hlaste bance a kartu zablokujte v aplikaci.</div></li>
+  </ul>
+  <div class="help"><span><b>Okradli vás?</b> Zavolejte hned své bance, pak Policii ČR · <a href="tel:158">158</a></span><span><b>Nahlásit incident</b> <a href="https://www.csirt.cz" target="_blank" rel="noopener">csirt.cz</a></span><span><b>Stížnost na únik osobních údajů</b> <a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a></span></div>
+  <div class="hibp"><b>Chcete vědět, jestli unikl i váš e-mail?</b> U velkých mezinárodních úniků si ho zdarma ověříte na <a href="https://haveibeenpwned.com" target="_blank" rel="noopener">haveibeenpwned.com</a>, důvěryhodné službě bezpečnostního výzkumníka Troye Hunta. České úniky z tohoto přehledu tam ale zatím nejsou. Pokud se vás týkají, firma vám to obvykle oznámí e-mailem nebo dopisem. Pozor na falešná oznámení: odkazy v nich neotevírejte a vše si ověřte na oficiálním webu firmy.</div>
+</div></section>
+
+<section class="band svc" id="sluzby"><div class="wrap">
+  <div class="eyeb">Pro firmy a úřady</div>
+  <h2>Řešíte bezpečnost své firmy?</h2>
+  <p class="svl">U incidentů v tomto přehledu, kde známe příčinu, šlo o neopravenou chybu v softwaru, slabé místo u dodavatele nebo lidskou chybu. To všechno se dá prověřit dřív, než přijde útok.</p>
+  <div class="svg">
+    <div><b>Kontrola zabezpečení</b>Projdeme vaše systémy, aktualizace a přístupy a řekneme, co opravit nejdřív.</div>
+    <div><b>Prověření dodavatelů</b>Sepíšeme, kteří dodavatelé vidí do vašich dat, a navrhneme, jak riziko zmenšit. Právě přes dodavatele unikla data zákazníků dm.</div>
+    <div><b>Připravenost na incident</b>Připravíme jednoduchý plán, kdo co dělá, když útok přijde.</div>
+  </div>
+  <div class="row"><a class="gbtn" href="https://calendly.com/pavelchmelar/30min" target="_blank" rel="noopener">Domluvit nezávaznou konzultaci</a></div>
+</div></section>
+
+<footer class="band" style="padding-top:40px;padding-bottom:40px">
+  <div class="fl">SESTAVIL PAVEL CHMELAR <span class="sep">·</span> IT A KYBERNETICKÁ BEZPEČNOST<br><span style="opacity:.7">© 2026 · <a href="https://pavelchmelar.com.au" target="_blank" rel="noopener">pavelchmelar.com.au</a> · <a href="https://www.linkedin.com/in/pach/" target="_blank" rel="noopener">LinkedIn</a></span></div>
+  <p class="s">Nezávislý přehled sestavený z oficiálních vyjádření firem a úřadů, zpráv ČTK a českých médií a specializovaných zdrojů (NÚKIB, ransomware.live, Lupa.cz). Tvrzení útočníků jsou označena jako nepotvrzená.</p>
+  <p class="s">Co sledujeme: útoky a úniky dat u českých firem, úřadů a institucí oznámené od 1. listopadu 2026. Zahraniční firmy zařazujeme, jen když je potvrzeno, že únik zasáhl české zákazníky, nebo když kvůli útoku nefungují služby v Česku. Obecné chyby v softwaru (např. Microsoft) uvádíme jen jako příčinu konkrétního incidentu. Pouze obecné informace, nejde o právní ani finanční radu.</p>
+  <p class="ver" id="ver"></p>
+</footer>
+
+<script id="data" type="application/json">
+{
+ "incidents": [
+  {
+   "id": "mvcr",
+   "org": "Ministerstvo vnitra ČR",
+   "sector": "Státní správa",
+   "detected": "2026-12-10",
+   "disclosed": "2026-12-10",
+   "status": "disrupted",
+   "conf": "Potvrzeno",
+   "sum": "Ministerstvo zaznamenalo ve čtvrtek 10. 12. večer útok na své weby a preventivně odpojilo všechny propojené systémy. Lidé si v pátek po celé republice nevyřídili občanky, pasy ani řidičáky a nefungovaly weby policie a hasičů ani Portál občana a eDoklady.",
+   "affected": "Podle ministerstva zatím žádný potvrzený únik",
+   "n": 0,
+   "data": "Podle ministra Metnara data pravděpodobně neunikla a stát nemá signály, že by se útočníci dostali k údajům občanů. Podle firmy ESET ministerstvo útok zřejmě zachytilo včas, bez zveřejnění technických podrobností to ale nejde ověřit. Šetření pokračuje.",
+   "actor": "Neznámý. Ministerstvo prověřuje více variant.",
+   "cause": "Zatím oficiálně nepotvrzeno. Deník N uvedl, že útočníci zřejmě zneužili chybu v systémech Microsoft známou jako NemesIIS, na kterou byla oprava k dispozici dva dny před útokem. Vládní zmocněnec pro digitalizaci Lukáš Klučka ale popřel, že by byl způsob útoku potvrzen.",
+   "vec": [
+    "Software vulnerability (reported)"
+   ],
+   "systems": "V sobotu 12. 12. obnovena evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy a aplikace Jenda; večer se postupně zpřístupnil Portál občana, Portál veřejné správy a eDoklady. Omezené zůstávají služby v oblasti azylu a migrace, a to i v tomto týdnu. Pro naléhavé záležitosti cizinců má od pondělí 14. 12. fungovat krizové pracoviště v Praze. Tísňové linky 158 a 150 fungovaly celou dobu. Informační linka ministerstva: 974 849 788.",
+   "src": [
+    [
+     "E15 / ČTK, 12. 12.",
+     "https://www.e15.cz/domaci/vetsina-systemu-ministerstva-vnitra-jiz-po-kybernetickem-utoku-opet-funguje-1438036"
+    ],
+    [
+     "Deník N, 13. 12.",
+     "https://denikn.cz/minuta/2288798"
+    ],
+    [
+     "ČTK, 12. 12.",
+     "https://www.ceskenoviny.cz/zpravy/vnitro-po-kyberutoku-obnovilo-vetsinu-systemu-podezreni-na-utok-mel-take-sukl/2913857"
+    ],
+    [
+     "ČT24, 10. 12.",
+     "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382"
+    ],
+    [
+     "Deník N, 11. 12.",
+     "https://denikn.cz/2287574/utocnici-statni-spravu-ochromili-zrejme-pomoci-predem-zname-chyby-v-systemech-microsoft"
+    ]
+   ]
+  },
+  {
+   "id": "tsk",
+   "org": "Technická správa komunikací hl. m. Prahy (parkování)",
+   "sector": "Samospráva a doprava",
+   "detected": "2026-12-11",
+   "disclosed": "2026-12-11",
+   "status": "down",
+   "conf": "Potvrzeno",
+   "sum": "V noci na pátek 11. 12. zaznamenala TSK pokusy o přístup k datům klientské zóny a dopoledne preventivně vypnula centrální systém pražských zón placeného stání.",
+   "affected": "Žádný únik dat zatím nezjištěn",
+   "n": 0,
+   "data": "Podle mluvčí TSK osobní data neunikla.",
+   "actor": "Neznámý. Podle ministra Metnara útok nesouvisí s útokem na ministerstvo vnitra.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Systém byl podle posledních zpráv stále vypnutý. Nejde platit krátkodobé parkování v aplikacích ani online spravovat a žádat o parkovací oprávnění; městské části (např. Praha 1 a Praha 4) nevydávají parkovací karty. Parkovací automaty fungují. Po dobu výpadku nehrozí pokuta za nezaplacené parkovné ani chybějící oprávnění a nejezdí monitorovací vozy. Platí ale zákazy stání a vyhrazená místa. TSK spolupracuje s odborníky na kybernetickou bezpečnost; termín obnovení zatím neoznámila.",
+   "src": [
+    [
+     "Český rozhlas, 13. 12.",
+     "https://cesky.radio.cz/problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-mv-nesouvisi-8905090"
+    ],
+    [
+     "Pražská Drbna / ČTK, 12. 12.",
+     "https://prazska.drbna.cz/doprava/908291-problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-mv.html"
+    ],
+    [
+     "Frekvence 1 / ČTK, 11. 12.",
+     "https://www.frekvence1.cz/clanky/zpravy-ctk/praha-kvuli-kyberutoku-vypnula-parkovaci-zony-pokuty-ted-nehrozi.shtml"
+    ],
+    [
+     "Lupa.cz",
+     "https://www.lupa.cz/aktuality/kyberneticky-utok-odstavil-prazsky-parkovaci-system-nejde-platit-ani-vyrizovat-opravneni/"
+    ],
+    [
+     "Novinky.cz, 11. 12.",
+     "https://www.novinky.cz/clanek/domaci-zpravy-hlavni-mesto-praha-praha-kvuli-kyberutoku-odstavila-zony-placeneho-stani-40613338"
+    ]
+   ]
+  },
+  {
+   "id": "sukl",
+   "org": "Státní ústav pro kontrolu léčiv (eRecept)",
+   "sector": "Zdravotnictví",
+   "detected": "2026-12-11",
+   "disclosed": "2026-12-12",
+   "status": "operating",
+   "conf": "Podezření na útok",
+   "sum": "SÚKL v pátek 11. 12. večer preventivně odstavil své služby kvůli podezření na kybernetický útok, včetně eReceptu, lékového záznamu a ePoukazu.",
+   "affected": "Žádný únik dat nehlášen",
+   "n": 0,
+   "data": "Ústav žádný únik dat neoznámil.",
+   "actor": "Neznámý. Podle ministra Metnara událost nesouvisí s útokem na ministerstvo vnitra.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "eRecept, lékový záznam a ePoukaz fungovaly znovu v sobotu kolem poledne, informační systém zdravotnických prostředků (ISZP) večer. Podle SÚKL jsou všechny služby funkční.",
+   "src": [
+    [
+     "ČTK, 12. 12.",
+     "https://www.ceskenoviny.cz/zpravy/vnitro-po-kyberutoku-obnovilo-vetsinu-systemu-podezreni-na-utok-mel-take-sukl/2913857"
+    ],
+    [
+     "Deník N, 13. 12.",
+     "https://denikn.cz/minuta/2288798"
+    ]
+   ]
+  },
+  {
+   "id": "financnisprava",
+   "org": "Finanční správa (weby)",
+   "sector": "Státní správa",
+   "detected": "2026-12-10",
+   "disclosed": "2026-12-10",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Ve čtvrtek 10. 12. odpoledne čelily kybernetickému útoku všechny weby Finanční správy. Úřad k nim z preventivních důvodů omezil přístup.",
+   "affected": "Žádný únik dat nehlášen",
+   "n": 0,
+   "data": "Finanční správa žádný únik dat neoznámila.",
+   "actor": "Neznámý. Druh útoku úřad neupřesnil.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Podle Finanční správy byla situace ještě týž den vyřešena, při dokončování prací ale mohlo docházet k občasným výpadkům webů.",
+   "src": [
+    [
+     "Novinky.cz, 10. 12.",
+     "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258"
+    ],
+    [
+     "Novinky.cz, 11. 12.",
+     "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-slovensko-bije-na-poplach-kvuli-vlne-kyberutoku-cesko-uz-hackeri-zasahli-40613465"
+    ]
+   ]
+  },
+  {
+   "id": "portal",
+   "org": "Portál občana, Portál veřejné správy a eDoklady (DIA)",
+   "sector": "Státní správa",
+   "detected": "2026-11-29",
+   "disclosed": "2026-11-29",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "V neděli 29. 11. ráno zaznamenala Digitální a informační agentura pokus o útok na Portál občana; u adresy webu se objevil nápis „HACKED BY GOTHIC PANDA ENTERPRISES“. Agentura preventivně vypnula i Portál veřejné správy a eDoklady.",
+   "affected": "Podle DIA data neunikla",
+   "n": 0,
+   "data": "Podle Digitální a informační agentury data neunikla.",
+   "actor": "Nepotvrzen. Nápis nese jméno čínské kyberšpionážní skupiny, sám o sobě ale nedokazuje, kdo za útokem stojí. Případ šetří policejní NCTEKK spolu s NÚKIB.",
+   "cause": "Podle ředitele DIA Bohdana Urbana sehrála roli neaktualizovaná část portálu a lidská chyba v administraci.",
+   "vec": [
+    "Unpatched software",
+    "Human error"
+   ],
+   "systems": "Služby byly nedostupné zhruba dva dny. Od úterý 1. 12. ráno se po bezpečnostním testování postupně obnovily.",
+   "src": [
+    [
+     "ČTK, 29. 11.",
+     "https://www.ceskenoviny.cz/zpravy/portal-obcana-zustane-po-kyberutoku-nepristupny-zrejme-do-pondelniho-rana/2908251"
+    ],
+    [
+     "Česká justice",
+     "https://www.ceska-justice.cz/2026/11/portal-obcana-kyberutok-gothic-panda/"
+    ],
+    [
+     "ČT24, 10. 12. (vyjádření DIA)",
+     "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382"
+    ],
+    [
+     "Forbes.cz, 1. 12.",
+     "https://forbes.cz/cesko-obnovuje-tri-statni-sluzby-po-kybernetickem-utoku-unik-dat-se-nepotvrdil/"
+    ]
+   ]
+  },
+  {
+   "id": "dm",
+   "org": "dm drogerie markt (e-shop dm.cz)",
+   "sector": "Obchod a e-shopy",
+   "detected": "2026-11-28",
+   "disclosed": "2026-11-29",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Únik se stal u amerického dodavatele Bazaarvoice, kterému dm předávalo údaje o objednávkách kvůli žádostem o recenze. Systémy samotného dm napadeny nebyly. Útočníci měli přístup od 15. do 22. října.",
+   "affected": "Zákazníci, kteří nakupovali online na dm.cz (počet neuveden)",
+   "n": 0,
+   "data": "Jméno, příjmení, e-mail, číslo objednávky a její celková hodnota. Platební údaje a hesla neunikly a z dat není vidět, co lidé koupili.",
+   "actor": "Neuveden.",
+   "cause": "Útok na dodavatele Bazaarvoice, který od dm dostával data o objednávkách.",
+   "vec": [
+    "Third-party supplier"
+   ],
+   "systems": "E-shop i aplikace Moje dm fungují normálně. Dotazy: dm@dm.cz.",
+   "src": [
+    [
+     "aRecenze.cz",
+     "https://www.arecenze.cz/clanky/unik-dat-z-e-shopu-dm-zasahl-i-cechy-prosinec-2026-utocnici-napadli-dodavatele-drogerie-znaji-jmena-i-hodnotu-objednavek/"
+    ]
+   ]
+  },
+  {
+   "id": "deichmann",
+   "org": "Deichmann (e-shop)",
+   "sector": "Obchod a e-shopy",
+   "detected": "",
+   "disclosed": "2026-11-26",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Neznámí hackeři se nabourali do internetového obchodu obuvnického řetězce a získali přístup k údajům zákazníků, i v Česku. Firma zákazníky informuje e-mailem.",
+   "affected": "Zákazníci e-shopu (počet neuveden)",
+   "n": 0,
+   "data": "Jméno a příjmení, fakturační a doručovací adresa, e-mail, telefon, faktury k objednávkám a zvolený způsob platby. Hesla ani platební karty podle firmy neunikly.",
+   "actor": "Neznámý.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Prodejny i e-shop fungují.",
+   "src": [
+    [
+     "Peníze.cz, 26. 11.",
+     "https://www.penize.cz/nakupy/500561-deichmann-napadli-hackeri-dostali-se-k-udajum-i-ceskych-zakazniku"
+    ],
+    [
+     "TN.cz, 26. 11.",
+     "https://tn.nova.cz/zpravodajstvi/clanek/662203-utok-na-obriho-prodejce-obuvi-hackeri-ukradli-udaje-o-zakaznicich"
+    ]
+   ]
+  },
+  {
+   "id": "cuni",
+   "org": "Univerzita Karlova",
+   "sector": "Školství",
+   "detected": "",
+   "disclosed": "2026-11-13",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Útočník napadl jednu z webových aplikací univerzity a přes ni se dostal k centrálnímu Studijnímu informačnímu systému (SIS), ze kterého stáhl část údajů včetně osobních.",
+   "affected": "Počet dotčených osob univerzita zjišťuje",
+   "n": 0,
+   "data": "Část údajů ze Studijního informačního systému včetně osobních údajů studentů a zaměstnanců; přesný rozsah univerzita neupřesnila.",
+   "actor": "Neznámý. Univerzita incident nahlásila NÚKIB a podává trestní oznámení.",
+   "cause": "Podle univerzity útok souvisel s celosvětovou vlnou útoků na weby v jazyce PHP, ve kterém byly oznámeny kritické bezpečnostní chyby.",
+   "vec": [
+    "Unpatched software"
+   ],
+   "systems": "Napadená aplikace byla odstavena a útok zastaven. Uživatelé musí do 10 dnů změnit heslo do Centrální autentizační služby (CAS). Podle pozdějšího vyjádření útok plošně neohrozil uživatelské účty.",
+   "src": [
+    [
+     "Novinky.cz, 13. 11.",
+     "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-hackersky-utok-40608494"
+    ],
+    [
+     "CNN Prima News",
+     "https://cnn.iprima.cz/kyberneticky-utok-na-univerzite-karlove-utocnik-neopravnene-ziskal-i-osobni-udaje-527100"
+    ],
+    [
+     "Forbes.cz",
+     "https://forbes.cz/univerzita-karlova-celi-kyberutoku-hackeri-stahli-cast-dat-ze-studijniho-systemu/"
+    ]
+   ]
+  },
+  {
+   "id": "partners",
+   "org": "Partners Financial Services (Simplea, Rentea)",
+   "sector": "Finance",
+   "detected": "2026-08-23",
+   "disclosed": "2026-11-12",
+   "status": "operating",
+   "conf": "Potvrzeno · data na leak site",
+   "sum": "Útok finanční skupina potvrdila už v srpnu. 12. listopadu se firma objevila na webu ransomwarové skupiny INC Ransom, která zveřejňuje ukradená data obětí, jež nezaplatí. Partners Banky se útok netýkal.",
+   "affected": "Část z ~600 000 klientů skupiny (přesný počet neuveden)",
+   "n": 0,
+   "data": "Identifikační a kontaktní údaje klientů, údaje o produktových smlouvách a záznamy starších hovorů z klientského centra. U klientů Simplea pojišťovny, penzijní společnosti Rentea nebo Partners investiční společnosti může jít o víc údajů. Peníze klientů zasaženy nebyly.",
+   "actor": "Ransomwarová skupina INC Ransom.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Služby fungují. Firma útok nahlásila ÚOOÚ, ČNB a NÚKIB a podala trestní oznámení. Klientům doporučuje ověřovat podezřelé hovory a zprávy přímo u svého poradce nebo na oficiálních kontaktech Partners.",
+   "src": [
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/map/CZ"
+    ],
+    [
+     "Seznam Zprávy",
+     "https://www.seznamzpravy.cz/clanek/314130"
+    ],
+    [
+     "Oznámení Partners (PDF)",
+     "https://www.partners.cz/userfiles/infomace-o-bezpecnostnim-incidentu-8a172f7c.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "coinmate",
+   "org": "Coinmate (kryptoburza)",
+   "sector": "Finance",
+   "detected": "2026-10-30",
+   "disclosed": "2026-11-03",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Útočník se 30. října dostal do části systémů české kryptoměnové burzy a stáhl osobní údaje uživatelů. Burza to oznámila 3. listopadu a zasaženým klientům poslala e-mail. Peníze ani kryptoměny na účtech podle burzy ohrožené nebyly.",
+   "affected": "123 200 uživatelů (podle burzy)",
+   "n": 123200,
+   "data": "Jméno, příjmení, pohlaví, datum a místo narození, státní příslušnost, adresa bydliště a telefonní číslo. E-maily, hesla, kódy pro dvoufázové ověření, doklady, rodná čísla, čísla účtů ani adresy peněženek podle burzy neunikly.",
+   "actor": "Neznámý.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Burza funguje, obchodování i výběry běží. Incident nahlásila ÚOOÚ a ČNB. Data mohou posloužit k podvodným hovorům zaměřeným na vybílení kryptopeněženek.",
+   "src": [
+    [
+     "Svět Androida, 3. 11.",
+     "https://www.svetandroida.cz/coinmate-unik-dat-123-tisic-uzivatelu/"
+    ],
+    [
+     "Kryptomagazín, 3. 11.",
+     "https://kryptomagazin.cz/ceskou-burzu-coinmate-napadli-hackeri-unikla-data-vice-nez-123-tisic-uzivatelu/"
+    ],
+    [
+     "Deník N",
+     "https://denikn.cz/minuta/2242536/"
+    ],
+    [
+     "Digitální první pomoc, 4. 11.",
+     "https://digitalniprvnipomoc.cz/aktuality-dpp/coinmate-unik-osobnich-udaju-telefonicke-podvody/"
+    ],
+    [
+     "Hospodářské noviny, 5. 11.",
+     "https://archiv.hn.cz/c1-67954830-z-ceske-kryptoburzy-coinmate-unikla-data-casti-klientu-ta-mohou-poslouzit-pro-jinou-vlnu-utoku-s-cilem-vybilit-kryptopenezenky"
+    ]
+   ]
+  },
+  {
+   "id": "dronetag",
+   "org": "Dronetag s.r.o.",
+   "sector": "Technologie a bezpečnost",
+   "detected": "2026-11-23",
+   "disclosed": "2026-12-09",
+   "status": "disrupted",
+   "conf": "Potvrzeno",
+   "sum": "Pražská firma, která provozuje síť pro odhalování dronů, potvrdila útok, který zjistila 23. listopadu. Útočníci podle ní získali i dokumenty k zakázkám pro státní bezpečnostní složky. Ransomwarová skupina Rhysida firmu 9. 12. uvedla na svém webu pro vydírání.",
+   "affected": "Klienti a část zaměstnanců firmy (počet neuveden)",
+   "n": 0,
+   "data": "Obchodní kontakty a dokumenty, údaje o zařízeních a jejich majitelích, část zdrojového kódu, osobní údaje některých zaměstnanců, dokumenty k zakázkám pro státní bezpečnostní složky a neveřejné pozvánky na vojenská cvičení.",
+   "actor": "Firma uvádí, že se k útoku přihlásila zločinecká skupina. Na webu pro vydírání ji uvedla skupina Rhysida.",
+   "cause": "Podle ředitele Lukáše Brchla útočník zneužil chybu v softwaru třetí strany na jednom serveru firmy a pak slabiny v její vlastní infrastruktuře.",
+   "vec": [
+    "Software vulnerability"
+   ],
+   "systems": "Firma zrušila napadené přístupy a dočasně vypnula cloudovou platformu. Aplikace se 30. 11. znovu spustila v omezeném režimu a další služby se postupně obnovují na nově postavené platformě. Firma podala trestní oznámení a varovala klienty před podvodnými e-maily, hovory a zprávami.",
+   "src": [
+    [
+     "ITBiz.cz / ČTK, 10. 12.",
+     "https://www.itbiz.cz/firmu-dronetag-napadli-hackeri-unikla-i-data-k-zakazkam-bezpecnostnich-slozek/"
+    ],
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/country/CZE"
+    ]
+   ]
+  },
+  {
+   "id": "hutniprojekt",
+   "org": "HUTNÍ PROJEKT",
+   "sector": "Průmysl a inženýring",
+   "detected": "",
+   "disclosed": "2026-12-02",
+   "status": "unclear",
+   "conf": "Pouze tvrzení útočníků",
+   "sum": "Skupina Lamashtu uvedla firmu na svém webu pro vydírání. Firma se veřejně nevyjádřila.",
+   "affected": "Neznámý",
+   "n": 0,
+   "data": "Neznámé (tvrzení útočníků).",
+   "actor": "Lamashtu (tvrzení).",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Neznámé.",
+   "src": [
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/map/CZ"
+    ]
+   ]
+  },
+  {
+   "id": "navisys",
+   "org": "NAVISYS",
+   "sector": "Firmy (obor neuveden)",
+   "detected": "",
+   "disclosed": "2026-11-30",
+   "status": "unclear",
+   "conf": "Pouze tvrzení útočníků",
+   "sum": "Ransomwarová skupina The Gentlemen uvedla firmu na svém webu pro vydírání. Firma se veřejně nevyjádřila.",
+   "affected": "Neznámý",
+   "n": 0,
+   "data": "Neznámé (tvrzení útočníků).",
+   "actor": "The Gentlemen (tvrzení).",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Neznámé.",
+   "src": [
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/map/CZ"
+    ]
+   ]
+  },
+  {
+   "id": "fastcr",
+   "org": "FAST ČR",
+   "sector": "Obchod a distribuce",
+   "detected": "",
+   "disclosed": "2026-11-20",
+   "status": "unclear",
+   "conf": "Pouze tvrzení útočníků",
+   "sum": "Ransomwarová skupina Everest uvedla distributora elektroniky na svém webu a hrozí zveřejněním dat, pokud firma nezačne vyjednávat. Firma se veřejně nevyjádřila.",
+   "affected": "Neznámý",
+   "n": 0,
+   "data": "Neznámé (tvrzení útočníků).",
+   "actor": "Everest (tvrzení).",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Neznámé.",
+   "src": [
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/map/CZ"
+    ],
+    [
+     "DeXpose",
+     "https://www.dexpose.io/everest-ransomware-hits-fast-cr/"
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-14T06:10:00+01:00",
+ "log": [
+  {
+   "d": "2026-12-14",
+   "t": "Přehled založen: 13 incidentů od 1. listopadu 2026 (ministerstvo vnitra, Portál občana, TSK Praha, SÚKL, Univerzita Karlova, Coinmate, dm, Deichmann, Partners a tvrzení ransomwarových skupin z ransomware.live)."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "02:03 – Přidán útok na weby Finanční správy (10. 12.). Dronetag: firma útok potvrdila, včetně úniku dokumentů k zakázkám pro bezpečnostní složky. Ministerstvo vnitra: azylové a migrační služby zůstávají omezené. TSK Praha: parkovací systém stále mimo provoz. Univerzita Karlova: bez novinek. Zkontrolováno: ransomware.live, ČTK, Novinky.cz, E15, ITBiz.cz, Pražská Drbna, NÚKIB."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "02:50 – Oprava: Coinmate. Útok proběhl 30. 10., burza ho oznámila 3. 11. (dříve chybně 5. 11.); podle burzy jde o 123 200 uživatelů. Ověřena data ostatních incidentů podle zdrojů; vše časy podle Prahy."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "06:10 – Bez nových potvrzených incidentů. TSK Praha: obnovení parkovacího systému zatím neoznámeno, stav beze změny. Ministerstvo vnitra: příčina útoku stále oficiálně nepotvrzena. Univerzita Karlova: bez novinek k rozsahu úniku. Zkontrolováno: ransomware.live, ČTK, Seznam Zprávy, Lupa.cz, ČT24, parking.praha.eu, NÚKIB."
+  }
+ ],
+ "gov": [
+  {
+   "d": "10. 12.",
+   "t": "NÚKIB poskytuje ministerstvu vnitra součinnost; krizový štáb vnitra zasedá opakovaně, i o víkendu."
+  },
+  {
+   "d": "11. 12.",
+   "t": "Ministr vnitra Lubomír Metnar označil útok za razantní a závažný a odstávku za preventivní; přirovnal ho k útokům na Evropskou komisi a instituce v Polsku a Řecku. Ministerstvo posílilo informační linku 974 849 788."
+  },
+  {
+   "d": "12. 12.",
+   "t": "Opozice kritizuje vládu za škrty v rozpočtech NÚKIB a BIS; premiér Babiš hájí postup ministerstva."
+  },
+  {
+   "d": "13. 12.",
+   "t": "Premiér Babiš v pořadu Partie řekl, že NÚKIB podle něj nefunguje dobře a měl vládu varovat; ředitele úřadu kritizoval. NÚKIB politická vyjádření nekomentuje a soustředí se na řešení incidentů."
+  },
+  {
+   "d": "26. 11.",
+   "t": "NÚKIB vydal analýzu útoků ruských státních aktérů na české instituce: zneužívání chyb v e-mailech, aplikacích a nezabezpečených routerech."
+  }
+ ],
+ "actors": []
+}
+</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const I=D.incidents.filter(x=>!x.vec.includes('Precautionary'));
+const SL={down:'Služby mimo provoz',disrupted:'Částečně omezeno',operating:'Funguje normálně',unclear:'Zatím nejasné'};
+const fd=s=>{if(!s)return'';const [y,m,d]=s.split('-').map(Number);return d+'. '+m+'.'+(y!==2026?' '+y:'')};
+const claimOnly=x=>/tvrzení/i.test(x.conf)&&!/^potvrz/i.test(x.conf);
+const leaked=I.filter(x=>!claimOnly(x)&&!/neunik|žádný|nehlášen|nezjištěn/i.test(x.affected)).length;
+const out=I.filter(x=>x.status==='down'||x.status==='disrupted').length;
+const pl=(n,a,b,c)=>n===1?a:(n>=2&&n<=4?b:c);
+$('figs').innerHTML=[[I.length,pl(I.length,'útok či únik sledujeme','útoky a úniky sledujeme','útoků a úniků sledujeme')+' od 1. listopadu'],[leaked,pl(leaked,'případ s potvrzeným únikem osobních údajů','případy s potvrzeným únikem osobních údajů','případů s potvrzeným únikem osobních údajů')],[out,pl(out,'organizace má','organizace mají','organizací má')+' teď služby mimo provoz nebo omezené']].map(f=>`<div class="fig"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+$('lede').textContent=`Česko zažívá vlnu kybernetických útoků. Výpadky zasáhly ministerstvo vnitra, Portál občana i pražské parkování a osobní údaje unikly z Univerzity Karlovy, kryptoburzy Coinmate či e-shopů dm a Deichmann. Podívejte se, jestli je na seznamu firma nebo úřad, který používáte, a co byste měli udělat.`;
+$('upd').textContent='Aktualizováno '+new Date(D.updated).toLocaleString('cs-CZ',{timeZone:'Europe/Prague',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})+' · kontrolujeme každé 3 hodiny';
+
+/* srozumitelné „co dělat“ podle toho, co uniklo */
+function todo(x){
+  const parts=(x.data+'.').split(/[.;]/).map(s=>s.toLowerCase()).filter(s=>s.trim()&&!/(^|[\s,(])(ne(?!bo(\s|$))\S*|žádn\S*|bez)(?=[\s,.)]|$)/.test(s));
+  const t=parts.join(' ');const a=[];
+  if(/kart/.test(t))a.push('Zkontrolujte výpisy z karty. Pokud jste v dané době platili, požádejte banku o novou kartu.');
+  if(/hesl|přihlaš/.test(t))a.push('Změňte toto heslo hned, a všude, kde jste použili stejné.');
+  if(/cas|studijní/.test(t))a.push('Studenti a zaměstnanci: změňte heslo do CAS, pokud jste to ještě neudělali, a nepoužívejte ho jinde.');
+  if(/rodné číslo|občansk|pas\b|doklad/.test(t))a.push('Unikly údaje z dokladů: dejte pozor na žádosti o půjčky na vaše jméno; ztracený nebo zneužitý doklad nahlaste na úřadě nebo policii.');
+  if(/zdravot|pacient|lék/.test(t))a.push('Jde o zdravotní údaje: buďte opatrní, pokud vás někdo kontaktuje ohledně vaší léčby, a zkontrolujte si výpis od zdravotní pojišťovny.');
+  if(/účtu|bankovní/.test(t))a.push('Jde o bankovní údaje: informujte banku a hlídejte nečekané platby a inkasa.');
+  if(/narození/.test(t))a.push('Datum narození pomáhá podvodníkům projít bezpečnostními otázkami; zbystřete u hovorů, které ho po vás chtějí „ověřit“.');
+  if(/hovor|smlouv/.test(t))a.push('Útočníci můžou znát detaily vašich smluv a hovorů. Každý hovor či zprávu o „změně smlouvy“ si ověřte u svého poradce na známém čísle.');
+  if(/kryptoburz|coinmate/.test((x.org+' '+x.sum).toLowerCase()))a.push('Nikomu nesdělujte obnovovací frázi (seed) ani kódy z aplikace; burza ani podpora o ně nikdy nežádají.');
+  a.push(claimOnly(x)?'Jde o tvrzení útočníků, zatím nepotvrzené. Sledujte, zda firma vydá oznámení.':'Počítejte s podvodnými hovory, SMS a e-maily, které tyto údaje využijí. Firmu kontaktujte jen přes její oficiální aplikaci nebo web.');
+  return a;
+}
+
+/* filtry */
+const F=[['all','Vše'],['out','Mimo provoz'],['gov','Stát a úřady'],['shop','E-shopy a obchody'],['fin','Finance'],['claim','Tvrzení hackerů']];
+let f='all',q='';
+const test=x=>(f==='all')||(f==='out'&&(x.status==='down'||x.status==='disrupted'))||(f==='gov'&&/Stát|Samospráva|Zdravotnictví|Školství/.test(x.sector))||(f==='shop'&&/Obchod/.test(x.sector))||(f==='fin'&&/Finance/.test(x.sector))||(f==='claim'&&claimOnly(x));
+$('chips').innerHTML=F.map(c=>`<button class="chip" data-f="${c[0]}" aria-pressed="${c[0]===f}">${esc(c[1])}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;f=b.dataset.f;$('chips').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===f));render()});
+const rank={down:0,disrupted:1,unclear:2,operating:3};
+function card(x,open){
+  const d=x.disclosed?fd(x.disclosed):'';
+  return `<details class="card k-${esc(x.status)}" id="c-${esc(x.id)}"${open?' open':''}><summary><span class="c-org"><h3>${esc(x.org)}</h3>${claimOnly(x)?'<span class="unc">Nepotvrzené tvrzení</span>':''}</span><span class="c-sec" data-d="${d?' · '+esc(d):''}">${esc(x.sector)}</span><span class="c-date">${esc(d)}</span><span class="st s-${esc(x.status)}">${esc(SL[x.status])}</span><span class="chev" aria-hidden="true"></span></summary>
+  <div class="body">
+   <p class="lead">${esc(x.sum)}</p>
+   <div><p class="eb">Co uniklo</p><p>${esc(x.data)}</p>${x.affected?`<p class="claim">Dotčení: ${esc(x.affected)}</p>`:''}</div>
+   <div><p class="eb">Služby</p><p>${esc(x.systems)}</p></div>
+   ${x.cause&&!x.vec.includes('Undisclosed')?`<div><p class="eb">Jak k tomu došlo</p><p>${esc(x.cause)}</p></div>`:''}
+   <div><p class="eb">Kdo za tím stojí</p><p>${esc(x.actor)}</p></div>
+   <div><p class="eb">Co byste měli udělat</p><ul class="todo">${todo(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
+   <div class="src">Zdroje: ${x.src.map(s=>/^https?:\/\//.test(s[1])?`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`:esc(s[0])).join('')}</div>
+  </div></details>`}
+let showAll=false;const FIRST=12;
+function render(){
+  const qq=q.toLowerCase();
+  const L=I.filter(x=>test(x)&&(!qq||(x.org+' '+x.sum+' '+x.sector).toLowerCase().includes(qq))).sort((a,b)=>rank[a.status]-rank[b.status]||b.disclosed.localeCompare(a.disclosed));
+  $('cnt').textContent=L.length+' '+pl(L.length,'incident','incidenty','incidentů')+' · nejdřív výpadky, pak nejnovější · klepněte na řádek pro detail';
+  const cut=(!showAll&&!qq&&f==='all'&&L.length>FIRST);const V=cut?L.slice(0,FIRST):L;
+  $('allwrap').hidden=!cut;$('allbtn').textContent='Zobrazit všech '+L.length+' incidentů';
+  $('cards').innerHTML=L.length?V.map(x=>card(x,qq&&L.length<=3)).join(''):'<div class="empty">V našem přehledu nic nenacházíme. To je dobrá zpráva, ale ne záruka: menší úniky se ne vždy zveřejní.</div>';
+  if(qq){const n=L.length;$('hint').textContent=n?`Nalezeno: ${n}. Viz níže.`:'V přehledu jsme nic nenašli.'}else $('hint').textContent='';
+}
+let t0;$('q').addEventListener('input',e=>{q=e.target.value.trim();clearTimeout(t0);t0=setTimeout(()=>{if(f!=='all'&&q){f='all';$('chips').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f==='all'))}render();if(q.length>2)$('incidents').scrollIntoView({behavior:'smooth',block:'start'})},450)});
+render();
+$('lat').innerHTML=I.slice().sort((a,b)=>b.disclosed.localeCompare(a.disclosed)||rank[a.status]-rank[b.status]).slice(0,5).map(x=>`<li><button type="button" data-id="${esc(x.id)}"><span class="o">${esc(x.org)}</span><span class="d">${esc(fd(x.disclosed))} · ${esc(x.sector)}</span><span class="x s-${esc(x.status)}">${esc(SL[x.status])}</span></button></li>`).join('');
+$('allbtn').addEventListener('click',()=>{showAll=true;render()});
+$('lat').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;showAll=true;q='';$('q').value='';f='all';$('chips').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f==='all'));render();const c=document.getElementById('c-'+b.dataset.id);if(c){c.open=true;c.scrollIntoView({behavior:'smooth',block:'start'})}});
+
+/* tipy od čtenářů (Formspree) */
+const TIP_ENDPOINT='https://formspree.io/f/xwlborda';
+{const fm=$('tipform'),ob=$('tipopen'),msg=$('tipmsg');
+ ob.addEventListener('click',()=>{const on=fm.hidden;fm.hidden=!on;ob.setAttribute('aria-expanded',on);if(on)fm.querySelector('input').focus()});
+ fm.addEventListener('submit',async e=>{e.preventDefault();const fd=new FormData(fm);fd.append('_subject','Kyber tracker CZ: tip od čtenáře');fd.append('zdroj','kyber tracker CZ');const b=fm.querySelector('button[type=submit]');b.disabled=true;msg.textContent='Odesílám…';
+  try{const r=await fetch(TIP_ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0;fm.reset();fm.hidden=true;ob.setAttribute('aria-expanded','false');msg.textContent='Děkujeme, tip jsme dostali. Ověříme ho a případně doplníme do přehledu.'}
+  catch(_){msg.textContent='Tip se nepodařilo odeslat. Zkuste to prosím znovu za chvíli.'}
+  finally{b.disabled=false}})}
+/* verze: verze stránky + čas dat + odkud se kopie načítá */
+const PAGE_VERSION='v1.3 · 14. 12. 2026';
+{const du=new Date(D.updated).toLocaleString('cs-CZ',{timeZone:'Europe/Prague',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
+ const host=/pavelchmelar\.cz$/.test(location.hostname)?'živý web':/github\.io$/.test(location.hostname)?'GitHub Pages':location.protocol==='file:'?'místní soubor':'náhled claude.ai';
+ $('ver').textContent=`Stránka ${PAGE_VERSION} · Data ${du} · ${D.incidents.length} záznamů · ${host}`;}
+/* tip správce hesel: na dotykových displejích klepnutím */
+document.querySelectorAll('.tip').forEach(b=>b.addEventListener('click',()=>{const w=b.parentElement;const on=!w.classList.contains('on');w.classList.toggle('on',on);b.setAttribute('aria-expanded',on)}));
+document.addEventListener('click',e=>{if(!e.target.closest('.tipw'))document.querySelectorAll('.tipw.on').forEach(w=>{w.classList.remove('on');w.querySelector('.tip').setAttribute('aria-expanded','false')})});
+}
+</script>
+</body>
+</html>
