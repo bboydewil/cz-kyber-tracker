@@ -2,7 +2,7 @@
 
 Veřejný a srozumitelný přehled kybernetických útoků a úniků dat, které zasáhly české firmy, úřady, nemocnice, školy a jejich zákazníky. Sleduje incidenty oznámené od 1. listopadu 2026.
 
-**Web:** https://kyber.pavelchmelar.cz
+**Web:** https://kyberutoky.cz
 
 ![Náhled](og-image.png)
 
