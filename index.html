@@ -238,13 +238,25 @@ footer a{color:var(--mint)}
    "affected": "Podle ministerstva zatím žádný potvrzený únik",
    "n": 0,
    "data": "Podle ministra Metnara data pravděpodobně neunikla a stát nemá signály, že by se útočníci dostali k údajům občanů. Podle firmy ESET ministerstvo útok zřejmě zachytilo včas, bez zveřejnění technických podrobností to ale nejde ověřit. Šetření pokračuje.",
-   "actor": "Neznámý. Podle premiéra Babiše stát zatím neví, kdo za útokem stál.",
-   "cause": "Zatím oficiálně nepotvrzeno. Deník N uvedl, že útočníci zřejmě zneužili chybu v systémech Microsoft známou jako NemesIIS, na kterou byla oprava k dispozici dva dny před útokem. Vládní zmocněnec pro digitalizaci Lukáš Klučka ale popřel, že by byl způsob útoku potvrzen.",
+   "actor": "Neznámý. Útok vyšetřuje policejní NCTEKK, NÚKIB a zpravodajské služby.",
+   "cause": "Zatím oficiálně nepotvrzeno. Podle premiéra Babiše problém trval od roku 2023: útočník se v systému pohyboval a útok připravoval, rok o tom nikdo nevěděl. Deník N dříve uvedl, že útočníci zřejmě zneužili chybu v systémech Microsoft známou jako NemesIIS; vládní zmocněnec Lukáš Klučka ale popřel, že by byl způsob útoku potvrzen.",
    "vec": [
     "Software vulnerability (reported)"
    ],
-   "systems": "V sobotu 12. 12. obnovena evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy a aplikace Jenda; fungují Portál občana, Portál veřejné správy a eDoklady. Od pondělí 14. 12. mají podle ministerstva normálně fungovat úřady vydávající doklady i matriky. Dál nefunguje cizinecká agenda; pro naléhavé záležitosti cizinců, hlavně kvůli vycestování, má od 14. 12. fungovat krizové pracoviště v Praze. Mimo provoz zůstává e-mail ministerstva a jeho vnitřní síť, podání jde poslat poštou nebo podat osobně na pracovištích na Letné a v Centrotexu (náměstí Hrdinů). Tísňové linky 158 a 150 fungovaly celou dobu. Informační linka ministerstva: 974 849 788.",
+   "systems": "Podle vlády už fungují všechny systémy důležité pro veřejnost: evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy, Portál občana a eDoklady. Úřady v Praze v pondělí 14. 12. potvrdily, že vše zase funguje. Podle ministra Metnara ale dál nefunguje e-mail a web ministerstva, jeho připojení k internetu, spisová služba a další vnitřní systémy; obnova potrvá spíš týdny než dny. Náměstek Lukáš Klučka uvedl, že ministerstvo musí přestavět celou svou IT infrastrukturu. Pro naléhavé záležitosti cizinců má fungovat krizové pracoviště v Praze. Podání jde poslat poštou nebo podat osobně na pracovištích na Letné a v Centrotexu (náměstí Hrdinů). Informační linka ministerstva: 974 849 788.",
    "src": [
+    [
+     "Deník.cz / ČTK, 14. 12.",
+     "https://www.denik.cz/cesko/kyberutok-ministerstvo-vnitra-co-funguje/"
+    ],
+    [
+     "Novinky.cz, 14. 12.",
+     "https://www.novinky.cz/clanek/domaci-babis-hrozila-paralyza-statu-40613745"
+    ],
+    [
+     "Hospodářské noviny, 14. 12.",
+     "https://domaci.hn.cz/c1-67973250-zasadni-ohrozeni-statu-byli-jsme-krucek-od-paralyzy-priznava-vlada-po-kyberutoku"
+    ],
     [
      "ČT24 / ČTK, 13. 12.",
      "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450"
@@ -281,19 +293,27 @@ footer a{color:var(--mint)}
    "sector": "Samospráva a doprava",
    "detected": "2026-12-11",
    "disclosed": "2026-12-11",
-   "status": "down",
+   "status": "operating",
    "conf": "Potvrzeno",
    "sum": "V noci na pátek 11. 12. zaznamenala TSK pokusy o přístup k datům klientské zóny a dopoledne preventivně vypnula centrální systém pražských zón placeného stání.",
    "affected": "Žádný únik dat zatím nezjištěn",
    "n": 0,
-   "data": "Podle mluvčí TSK osobní data neunikla.",
+   "data": "Podle mluvčí TSK podle dosavadních zjištění neunikly osobní ani jiné důvěrné údaje. Útočníci se pokoušeli dostat k datům klientské zóny.",
    "actor": "Neznámý. Podle ministra Metnara útok nesouvisí s útokem na ministerstvo vnitra.",
    "cause": "",
    "vec": [
     "Undisclosed"
    ],
-   "systems": "Systém byl podle posledních zpráv stále vypnutý. Nejde platit krátkodobé parkování v aplikacích ani online spravovat a žádat o parkovací oprávnění; městské části (např. Praha 1 a Praha 4) nevydávají parkovací karty. Parkovací automaty fungují. Po dobu výpadku nehrozí pokuta za nezaplacené parkovné ani chybějící oprávnění a nejezdí monitorovací vozy. Platí ale zákazy stání a vyhrazená místa. TSK spolupracuje s odborníky na kybernetickou bezpečnost; termín obnovení zatím neoznámila.",
+   "systems": "Systém zón placeného stání je od pondělí 14. 12. znovu v provozu. Za parkování se opět platí a od 15:00 se vracejí kontroly, takže zase hrozí pokuty. Během výpadku od pátku 11. 12. nešlo platit parkování v aplikacích ani online vyřizovat parkovací oprávnění; za tu dobu pokuty nehrozily.",
    "src": [
+    [
+     "iROZHLAS, 14. 12.",
+     "https://www.irozhlas.cz/zpravy-domov/system-placeneho-stani-v-praze-je-opet-v-provozu-od-patku-byl-vypnuty-kvuli_2612141251_raf"
+    ],
+    [
+     "ITBiz.cz / ČTK, 14. 12.",
+     "https://www.itbiz.cz/v-praze-opet-funguje-system-zon-placeneho-stani-plne-v-provozu-jsou-i-urady/"
+    ],
     [
      "Český rozhlas, 13. 12.",
      "https://cesky.radio.cz/problemy-prazskeho-systemu-parkovani-podle-metnara-s-kyberutoky-na-mv-nesouvisi-8905090"
@@ -342,6 +362,35 @@ footer a{color:var(--mint)}
     [
      "Deník N, 13. 12.",
      "https://denikn.cz/minuta/2288798"
+    ]
+   ]
+  },
+  {
+   "id": "orea",
+   "org": "OREA Hotels & Resorts",
+   "sector": "Cestovní ruch a hotely",
+   "detected": "2026-12-10",
+   "disclosed": "2026-12-11",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Útočníci ve čtvrtek 10. 12. napadli rezervační systém největšího českého hotelového řetězce. Firma podle svých slov útok hned zastavila a spolupracuje s odborníky na kybernetickou bezpečnost.",
+   "affected": "Asi 1 300 hostů; firma pro jistotu informovala všech 16 000 hostů",
+   "n": 1300,
+   "data": "Jméno, e-mail a telefon hostů, číslo rezervace, termín pobytu a cena. Hesla, přihlašovací údaje ani platební údaje podle firmy neunikly.",
+   "actor": "Neznámý. Souvislost s útoky na státní instituce firma nepotvrdila, ale ani nevyloučila.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Útok byl podle firmy zastaven. Hosté by měli počítat s podvodnými e-maily a zprávami, které se tváří jako zprávy od hotelu, a odkazy v nich neotevírat.",
+   "src": [
+    [
+     "TN.cz, 11. 12.",
+     "https://tn.nova.cz/zpravodajstvi/clanek/663508-velky-cesky-hotelovy-retezec-napadli-hackeri-mohli-ziskat-citlive-udaje-hostu"
+    ],
+    [
+     "OREA: varování před podvodnými zprávami",
+     "https://www.orea.cz/en/page/warning-about-fraudulent-messages"
     ]
    ]
   },
@@ -715,7 +764,7 @@ footer a{color:var(--mint)}
    ]
   }
  ],
- "updated": "2026-12-14T12:19:00+01:00",
+ "updated": "2026-12-14T15:20:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -740,6 +789,10 @@ footer a{color:var(--mint)}
   {
    "d": "2026-12-14",
    "t": "12:19 – Bez nových potvrzených incidentů. ČNB od 11. 12. preventivně omezila přístup na svůj web jen z Česka a Slovenska; sama napadena nebyla. Ministerstvo vnitra: vláda dnes jedná o útoku, příčina stále oficiálně nepotvrzena. TSK Praha: obnovení parkování zatím neoznámeno. Univerzita Karlova: bez novinek. Zkontrolováno: ransomware.live, Lupa.cz, ČT24, Forbes.cz, parking.praha.eu, NÚKIB."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "15:20 – Doplněn útok na hotelový řetězec OREA (10. 12.): podle firmy mohly uniknout údaje asi 1 300 hostů. TSK Praha: systém placeného stání je od 14. 12. znovu v provozu, kontroly od 15:00, data podle TSK neunikla. Ministerstvo vnitra: služby pro veřejnost fungují, e-mail, web a vnitřní systémy budou mimo provoz ještě týdny; podle premiéra problém trval od roku 2023. Univerzita Karlova: bez novinek. Zkontrolováno: ransomware.live (bez nových obětí), Lupa.cz, iROZHLAS, ITBiz.cz, Deník.cz, Novinky.cz, HN, TN.cz."
   }
  ],
  "gov": [
@@ -762,6 +815,10 @@ footer a{color:var(--mint)}
   {
    "d": "13. 12.",
    "t": "Premiér Babiš uvedl, že stát zatím neví, kdo za útokem na ministerstvo vnitra stál. Vláda útok projedná v pondělí 14. 12., Bezpečnostní rada státu v úterý 15. 12."
+  },
+  {
+   "d": "14. 12.",
+   "t": "Vláda projednala útok na ministerstvo vnitra. Premiér Babiš ho označil za zásadní ohrožení státu: problém podle něj trval od roku 2023 a Česko bylo krůček od paralýzy. Bývalý ministr vnitra Rakušan se proti jeho tvrzením ohradil. Útok bude v úterý 15. 12. prvním bodem Bezpečnostní rady státu."
   },
   {
    "d": "26. 11.",
