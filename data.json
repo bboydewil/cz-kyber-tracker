@@ -17,7 +17,7 @@
    "vec": [
     "Undisclosed"
    ],
-   "systems": "V pátek 18. 12. ráno firma obnovila velkoobchodní výdejní terminály a zásobování čerpacích stanic je podle ní plynulé. Výrobu v rafineriích v Litvínově a Kralupech nad Vltavou útok podle firmy neomezil. Pozor při cestě na Slovensko: všechny tamní stanice Orlen byly v pátek dopoledne dál zavřené. V Litvě podle médií Orlen ve čtvrtek zastavil provoz všech svých 30 stanic.",
+   "systems": "V pátek 18. 12. ráno firma obnovila velkoobchodní výdejní terminály a zásobování čerpacích stanic je podle ní plynulé. Výrobu v rafineriích v Litvínově a Kralupech nad Vltavou útok podle firmy neomezil. Na Slovensku od soboty 19. 12. zase fungují všechny samoobslužné stanice Orlen Express. Z velkých stanic s obsluhou jich v neděli 20. 12. bylo otevřených šest, ostatní firma teprve spouští. V Litvě podle médií Orlen obnovil provoz všech 30 stanic.",
    "src": [
     [
      "ČTK, 18. 12.",
@@ -40,8 +40,12 @@
      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-padl-ofiara-ataku-ransomware-gawkowski-potwierdza"
     ],
     [
-     "Teraz.sk / TASR, 18. 12. (stanice na Slovensku)",
-     "https://www.teraz.sk/ekonomika/slovenske-cerpacie-stanice-orlenu-zost/1016469-clanok.html"
+     "Teraz.sk / TASR, 20. 12. (stanice na Slovensku)",
+     "https://www.teraz.sk/slovensko/orlen-postupne-otvara-aj-obsluhovane-/1016938-clanok.html"
+    ],
+    [
+     "Seznam Zprávy, 19. 12. (Litva)",
+     "https://www.seznamzpravy.cz/tag/kyberneticky-utok-35263"
     ]
    ]
   },
@@ -62,11 +66,15 @@
    "vec": [
     "Software vulnerability (reported)"
    ],
-   "systems": "Podle vlády už fungují všechny systémy důležité pro veřejnost: evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy, Portál občana a eDoklady. Úřady v Praze v pondělí 14. 12. potvrdily, že vše zase funguje. Stav k pátku 18. 12.: podle ČTK dál nefungují weby ministerstva, policie a hasičů ani e-mail ministerstva a jeho připojení k internetu. Úplná obnova vnitřních systémů potrvá podle ministra Metnara týdny až jednotky měsíců. Ministerstvo kontroluje a čistí 3 500 počítačů. Útok podle ministerstva zničil jeho vnitřní síť. Náměstek Lukáš Klučka uvedl, že plán obnovy je připravený a ministerstvo staví úplně nové prostředí. S odstraňováním následků pomáhá od začátku armáda. Ministerstvo obrany navrhne vládě, aby mohlo pomáhat až 70 vojáků, nejdéle do 31. března 2027. Vláda o tom má jednat v pondělí 21. 12. Cizinecká agenda dál běží v krizovém režimu a její e-mail ani datová schránka pro pobytové záležitosti nefungují. Pro naléhavé případy, třeba cestovní doklady, funguje od pondělí 14. 12. krizové pracoviště v Praze na Chodově (ulice Cigánkova). Kapacitu má velmi omezenou, proto tam choďte jen s věcmi, které nepočkají: s výjezdním příkazem nebo překlenovacím štítkem kvůli nutné cestě a s žádostí o pobyt dítěte narozeného v Česku, kterému brzy končí 60denní lhůta. V Brně se podle plánu mělo otevřít ve středu 16. 12. (otevření zatím nemám potvrzené), další kraje mají následovat. Cizincům teď neběží lhůty u žádostí, které musí podat osobně na úřadě; podat je mohou později. Novinky ministerstvo zveřejňuje hlavně na facebooku Informačního portálu pro cizince. Výpadek zasáhl i Ubyport, systém, ve kterém ubytovatelé hlásí zahraniční hosty. Podle policie má znovu běžet nejpozději v pátek 18. 12. v poledne (obnovení zatím nemám potvrzené). Do obnovení mají ubytovatelé počkat a neposílat hlášení na papíře ani datovou schránkou. Krizové linky pro cizince: 950 819 311 (běžné pobyty) a 950 819 322 (dočasná ochrana), v provozu pondělí až čtvrtek 8:00–16:00 a pátek 8:00–14:00. Podání jde poslat poštou nebo podat osobně na pracovištích na Letné a v Centrotexu (náměstí Hrdinů). Informační linka ministerstva: 974 849 788.",
+   "systems": "Podle vlády už fungují všechny systémy důležité pro veřejnost: evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy, Portál občana a eDoklady. Úřady v Praze v pondělí 14. 12. potvrdily, že vše zase funguje. Stav k pátku 18. 12.: podle ČTK dál nefungují weby ministerstva, policie a hasičů ani e-mail ministerstva a jeho připojení k internetu. Úplná obnova vnitřních systémů potrvá podle ministra Metnara týdny až jednotky měsíců. Ministerstvo kontroluje a čistí 3 500 počítačů. Útok podle ministerstva zničil jeho vnitřní síť. Náměstek Lukáš Klučka uvedl, že plán obnovy je připravený a ministerstvo staví úplně nové prostředí. S odstraňováním následků pomáhá od začátku armáda. Ministerstvo obrany navrhne vládě, aby mohlo pomáhat až 70 vojáků, nejdéle do 31. března 2027. Vláda o tom má jednat v pondělí 21. 12. Cizinecká agenda dál běží v krizovém režimu a její e-mail ani datová schránka pro pobytové záležitosti nefungují. Pro naléhavé případy, třeba cestovní doklady, funguje od pondělí 14. 12. krizové pracoviště v Praze na Chodově (ulice Cigánkova). Kapacitu má velmi omezenou, proto tam choďte jen s věcmi, které nepočkají: s výjezdním příkazem nebo překlenovacím štítkem kvůli nutné cestě a s žádostí o pobyt dítěte narozeného v Česku, kterému brzy končí 60denní lhůta. Podle informací z pátku 18. 12. už provizorní pracoviště funguje i v Brně. Cizincům teď neběží lhůty u žádostí, které musí podat osobně na úřadě; podat je mohou později. Novinky ministerstvo zveřejňuje hlavně na facebooku Informačního portálu pro cizince. Výpadek zasáhl i Ubyport, systém, ve kterém ubytovatelé hlásí zahraniční hosty. Podle policie má znovu běžet nejpozději v pátek 18. 12. v poledne (obnovení zatím nemám potvrzené). Do obnovení mají ubytovatelé počkat a neposílat hlášení na papíře ani datovou schránkou. Krizové linky pro cizince: 950 819 311 (běžné pobyty) a 950 819 322 (dočasná ochrana), v provozu pondělí až čtvrtek 8:00–16:00 a pátek 8:00–14:00. Podání jde poslat poštou nebo podat osobně na pracovištích na Letné a v Centrotexu (náměstí Hrdinů). Informační linka ministerstva: 974 849 788.",
    "src": [
     [
      "ČTK, 18. 12. (obnova systémů)",
      "https://www.ceskenoviny.cz/zpravy/metnar-obnoveni-vnitrnich-systemu-vnitra-po-kyberutoku-potrva-tydny-az-mesice/2917393"
+    ],
+    [
+     "iROZHLAS, 18. 12. (pracoviště pro cizince)",
+     "https://www.irozhlas.cz/zpravy-domov/po-utoku-na-vnitro-jsou-omezene-vnitrni-systemy-a-cizinecka-agenda-rekl-metnar_2612181545_jor"
     ],
     [
      "iROZHLAS, 18. 12. (sněmovní výbor)",
@@ -91,102 +99,6 @@
     [
      "ČTK, 15. 12. (hodnocení odborníků)",
      "https://www.ceskenoviny.cz/zpravy/odbornici-riziko-dalsich-kybernetickych-utoku-na-verejnou-spravu-je-vysoke/2916147"
-    ],
-    [
-     "Deník.cz / ČTK, 15. 12. (lhůty pro cizince, Ubyport)",
-     "https://prazsky.denik.cz/zpravy-region/cizincum-kvuli-kyberutoku-nebezi-nektere-lhuty-informace-najdou-na-facebooku/"
-    ],
-    [
-     "Deník N / ČTK, 15. 12.",
-     "https://denikn.cz/minuta/2291024"
-    ],
-    [
-     "Seznam Zprávy, 15. 12.",
-     "https://seznamzpravy.cz/clanek/domaci-kauzy-zavaznost-9-z-10-cesku-po-kyberutoku-hrozilo-oslepeni-policie-a-tajnych-sluzeb-322979"
-    ],
-    [
-     "Novinky.cz, 15. 12.",
-     "https://www.novinky.cz/clanek/domaci-kyberutok-prisel-od-odboroveho-svazu-policie-40614004"
-    ],
-    [
-     "Deník.cz / ČTK, 15. 12.",
-     "https://www.denik.cz/cesko/hackeri-pronikli-na-vnitro-pres-server-policejnich-odboru-tvrdi-metnar/"
-    ],
-    [
-     "Echo24, 15. 12. (obnova systémů)",
-     "https://m.echo24.cz/a/HpmcJ/zpravy-domov-metnar-kritika-rakusana-kyberutok-na-statni-sluzby"
-    ],
-    [
-     "ČTK, 15. 12.",
-     "https://www.ceskenoviny.cz/zpravy/zive-vcasne-odpojeni-systemu-vnitra-podle-babise-zabranilo-paralyze/2915719"
-    ],
-    [
-     "Echo24, 15. 12.",
-     "https://www.echo24.cz/a/H4ZK6/zpravy-domaci-pokud-by-hackersky-utok-pokracoval-zastavil-by-banky-i-pojistovny-vlada-namestek-klucka"
-    ],
-    [
-     "CNN Prima News / ČTK, 15. 12.",
-     "https://cnn.iprima.cz/rakusan-manipuloval-informacemi-rika-metnar-o-kyberutocich-babis-ocenil-odstaveni-systemu-529913"
-    ],
-    [
-     "Deník.cz / ČTK, 14. 12. (cizinecká agenda)",
-     "https://prazsky.denik.cz/zpravy-region/cizinecka-agenda-zustava-v-krizi-na-chodove-uz-funguje-nahradni-pracoviste/"
-    ],
-    [
-     "Lupa.cz, 14. 12.",
-     "https://www.lupa.cz/aktuality/kyberutocnik-byl-v-siti-ministerstva-vnitra-17-mesicu-o-vetsine-jeho-pusobeni-nema-urad-data/"
-    ],
-    [
-     "iROZHLAS / ČTK, 14. 12.",
-     "https://irozhlas.cz/zpravy-domov/utok-na-site-ministerstva-vnitra-prisel-pres-aplikaci-odboru-uvedl-resort-kdo-za_2612141956_dci"
-    ],
-    [
-     "Deník N, 14. 12.",
-     "https://denikn.cz/minuta/2290203/"
-    ],
-    [
-     "Echo24, 14. 12.",
-     "https://www.echo24.cz/a/He3Mf/zpravy-domov-kyberutok-na-ministerstvo-vnitra-prisel-pres-aplikaci-odboroveho-svazu"
-    ],
-    [
-     "Deník.cz / ČTK, 14. 12.",
-     "https://www.denik.cz/cesko/kyberutok-ministerstvo-vnitra-co-funguje/"
-    ],
-    [
-     "Novinky.cz, 14. 12.",
-     "https://www.novinky.cz/clanek/domaci-babis-hrozila-paralyza-statu-40613745"
-    ],
-    [
-     "Hospodářské noviny, 14. 12.",
-     "https://domaci.hn.cz/c1-67973250-zasadni-ohrozeni-statu-byli-jsme-krucek-od-paralyzy-priznava-vlada-po-kyberutoku"
-    ],
-    [
-     "ČT24 / ČTK, 13. 12.",
-     "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450"
-    ],
-    [
-     "ČTK, 13. 12.",
-     "https://www.ceskenoviny.cz/zpravy/ct-sluzby-odstavene-kvuli-kyberutoku-budou-podle-vnitra-od-pondeli-fungovat/2915098"
-    ],
-    [
-     "E15 / ČTK, 12. 12.",
-     "https://www.e15.cz/domaci/vetsina-systemu-ministerstva-vnitra-jiz-po-kybernetickem-utoku-opet-funguje-1438036"
-    ],
-    [
-     "Deník N, 13. 12.",
-     "https://denikn.cz/minuta/2288798"
-    ],
-    [
-     "ČTK, 12. 12.",
-     "https://www.ceskenoviny.cz/zpravy/vnitro-po-kyberutoku-obnovilo-vetsinu-systemu-podezreni-na-utok-mel-take-sukl/2913857"
-    ],
-    [
-     "ČT24, 10. 12.",
-     "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382"
-    ],
-    [
-     "Deník N, 11. 12.",
-     "https://denikn.cz/2287574/utocnici-statni-spravu-ochromili-zrejme-pomoci-predem-zname-chyby-v-systemech-microsoft"
     ]
    ]
   },
@@ -757,7 +669,7 @@
    "sector": "Technologie a bezpečnost",
    "detected": "2026-11-23",
    "disclosed": "2026-12-09",
-   "status": "disrupted",
+   "status": "operating",
    "conf": "Potvrzeno",
    "sum": "Pražská firma, která provozuje síť pro odhalování dronů, potvrdila útok, který zjistila 23. listopadu. Útočníci podle ní získali i dokumenty k zakázkám pro státní bezpečnostní složky. Ransomwarová skupina Rhysida firmu 9. 12. uvedla na svém webu pro vydírání.",
    "affected": "Klienti a část zaměstnanců firmy (počet neuveden)",
@@ -768,11 +680,15 @@
    "vec": [
     "Software vulnerability"
    ],
-   "systems": "Firma zrušila napadené přístupy a dočasně vypnula cloudovou platformu. Aplikace se 30. 11. znovu spustila v omezeném režimu a další služby se postupně obnovují na nově postavené platformě. Firma podala trestní oznámení a varovala klienty před podvodnými e-maily, hovory a zprávami.",
+   "systems": "Aplikace se vrátila do běžného režimu 9. 12. a od 11. 12. je znovu dostupná i celá historie. Služby běží na nově postavené platformě a uživatelé si museli nastavit nové heslo. Firma podala trestní oznámení a varovala klienty před podvodnými e-maily, hovory a zprávami.",
    "src": [
     [
      "ITBiz.cz / ČTK, 10. 12.",
      "https://www.itbiz.cz/firmu-dronetag-napadli-hackeri-unikla-i-data-k-zakazkam-bezpecnostnich-slozek/"
+    ],
+    [
+     "DroneXL, 15. 12. (anglicky, obnova služeb)",
+     "https://dronexl.co/2026/12/15/dronetag-cyberattack-data-theft-military-documents-signing-keys/"
     ],
     [
      "ransomware.live (CZ)",
@@ -858,9 +774,38 @@
      "https://www.dexpose.io/everest-ransomware-hits-fast-cr/"
     ]
    ]
+  },
+  {
+   "id": "coi",
+   "org": "Česká obchodní inspekce (web)",
+   "sector": "Státní správa",
+   "detected": "2026-11-24",
+   "disclosed": "2026-11-24",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Hackeři napadli web České obchodní inspekce. Některé návštěvníky přesměroval na cizí e-shop s padělky, například napodobeninami hodinek. Úřad útok potvrdil 24. 11.",
+   "affected": "Část návštěvníků webu; únik dat nehlášen",
+   "n": 0,
+   "data": "Úřad žádný únik osobních údajů neoznámil.",
+   "actor": "Neznámý.",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Podle mluvčího šlo o takzvaný SEO spam, tedy zneužití webu k propagaci cizích stránek, a cílem nebylo úřad poškodit. Návštěvníci z Česka a EU podle něj nic nepoznali. Externí firma web čistila, aktualizovala a měnila hesla. Práce měly skončit 24. 11. večer.",
+   "src": [
+    [
+     "Novinky.cz, 24. 11.",
+     "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-hackeri-napadli-coi-40610278"
+    ],
+    [
+     "Novinky.cz, 28. 11.",
+     "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-hackeri-utoci-na-urady-v-cesku-obcane-mohou-pocitit-nasledky-40610597"
+    ]
+   ]
   }
  ],
- "updated": "2026-12-20T11:50:00+01:00",
+ "updated": "2026-12-21T11:38:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -961,6 +906,10 @@
   {
    "d": "2026-12-18",
    "t": "11:43 – Přidán útok na Orlen Unipetrol (17. 12.): firma dočasně omezila velkoobchodní výdej paliv, v pátek ráno ho obnovila. Čerpací stanice v Česku fungovaly bez omezení, únik dat firma neoznámila. Ministerstvo vnitra: úplná obnova vnitřních systémů potrvá podle ministra týdny až jednotky měsíců, služby pro cizince zůstávají omezené; obnovení Ubyportu zatím není potvrzeno. Univerzita Karlova: bez novinek k rozsahu úniku. Únik dokladů u dodavatele Booking.com v přehledu není, protože zasažení českých zákazníků není potvrzeno. Zkontrolováno: ransomware.live (stav z 17. 12. 12:41, bez nových obětí), Lupa.cz (bez RSS), ČTK, ČT24, iROZHLAS, Aktuálně.cz, Deník.cz, Deník N, E15, Seznam Zprávy, NÚKIB, DeXpose."
+  },
+  {
+   "d": "2026-12-21",
+   "t": "11:38 – Doplněn útok na web České obchodní inspekce z 24. 11., který v přehledu chyběl. Dronetag: služby jsou obnovené. Orlen: na Slovensku znovu fungují samoobslužné stanice a část stanic s obsluhou. Ministerstvo vnitra: provizorní pracoviště pro cizince funguje v Praze i v Brně; o pomoci až 70 vojáků má dnes jednat vláda, výsledek zatím není známý."
   }
  ],
  "gov": [
