@@ -1,6 +1,47 @@
 {
  "incidents": [
   {
+   "id": "fio",
+   "org": "Fio banka",
+   "sector": "Finance",
+   "detected": "2026-12-21",
+   "disclosed": "2026-12-22",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "V pondělí 21. 12. útočník provedl podvodné platby z účtů zhruba 30 klientů Fio banky, hlavně ze Slovenska. Čtyři z nich jsou z Česka. Banka odhaduje škodu na 500 tisíc eur (asi 12,2 milionu korun). Útok podle svého vyjádření odhalila a zastavila a klientům peníze vrací v plné výši.",
+   "affected": "Zhruba 30 klientů, z toho 4 z Česka; únik dat nehlášen",
+   "n": 0,
+   "data": "Útočníkovi šlo o peníze na účtu. Využil k tomu čísla transparentních účtů, která jsou veřejná. Úniku klientských dat ze systémů banky podle mluvčího nic nenasvědčuje.",
+   "actor": "Neznámý. Jednomu z klientů odešlo 10 tisíc eur na účet s litevským číslem (IBAN).",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "V pondělí 21. 12. byly elektronické služby banky omezené asi na půl hodiny, od úterý fungují normálně. Jeden z okradených klientů uvedl, že platbu nezadal ani nepotvrdil. Jak přesně platby prošly, banka zatím nevysvětlila.",
+   "src": [
+    [
+     "Seznam Zprávy, 22. 12.",
+     "https://www.seznamzpravy.cz/clanek/ekonomika-finance-fio-banka-pod-kyberutokem-mezi-poskozenymi-byli-i-ctyri-klienti-z-ceska-323625"
+    ],
+    [
+     "ČTK, 22. 12.",
+     "https://www.ceskenoviny.cz/zpravy/asi-30-klientu-fio-banky-prislo-pri-kyberutoku-o-pul-milionu-eur-uvedl-list-sme/2918910"
+    ],
+    [
+     "Forbes, 22. 12.",
+     "https://forbes.cz/klientum-fio-banky-zmizelo-z-uctu-pul-milionu-eur-banka-potvrdila-kyberutok/"
+    ],
+    [
+     "TN.cz, 22. 12.",
+     "https://tn.nova.cz/zpravodajstvi/clanek/664256-klientum-velke-banky-zmizely-z-uctu-miliony-korun-platbu-jsme-nezadali-nechapali"
+    ],
+    [
+     "SITA, 22. 12. (slovensky)",
+     "https://sita.sk/klientom-fio-banky-zmizlo-pri-kybernetickom-utoku-na-slovensku-z-uctov-pol-miliona-eur/"
+    ]
+   ]
+  },
+  {
    "id": "orlen",
    "org": "Orlen Unipetrol (paliva, čerpací stanice ORLEN)",
    "sector": "Energetika a paliva",
@@ -914,6 +955,10 @@
   {
    "d": "2026-12-22",
    "t": "11:50 – Ministerstvo vnitra: vláda 21. 12. schválila pomoc až 70 vojáků, krizová pracoviště pro cizince fungují v Praze, Brně a Plzni. Vláda odvolala ředitele NÚKIB Lukáše Kintra (dočasně úřad vede Tomáš Krejčí). Orlen Unipetrol: bez novinek od obnovení výdeje 18. 12. Žádný nový incident nenalezen; ransomware.live a Lupa.cz z tohoto prostředí nebyly dostupné."
+  },
+  {
+   "d": "2026-12-23",
+   "t": "02:49 – Doplněn útok na Fio banku (21. 12.): podvodné platby z účtů zhruba 30 klientů, čtyři z nich z Česka, škoda asi 500 tisíc eur. Banka peníze vrací."
   }
  ],
  "gov": [
