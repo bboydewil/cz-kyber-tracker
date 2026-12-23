@@ -206,6 +206,36 @@ footer a{color:var(--mint)}
   </div>
 </div></section>
 
+<style>
+.nl{background:light-dark(#eaf6f4,#0d2e37)}
+.nlg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+.nl h2{margin:8px 0 8px;font-size:clamp(24px,3vw,32px);font-weight:800}
+.nl .lead2{margin:0;font-size:16px;max-width:54ch}
+.nl ul{margin:12px 0 0;padding-left:18px;font-size:15px}.nl li{margin:3px 0}
+.nlf{display:flex;flex-direction:column;gap:10px}
+.nlrow{display:flex;gap:8px;flex-wrap:wrap}
+.nlrow input{flex:1 1 220px;min-height:48px;padding:0 16px;font-size:16px;font-family:inherit;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--tx)}
+.nlrow input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.nlrow .gbtn{flex:none;display:inline-flex}
+.nlsm{font-size:13px;color:var(--gr);margin:0}
+.nlmsg{font-size:14.5px;margin:0;min-height:1.2em}
+@media(max-width:760px){.nlg{grid-template-columns:1fr}}
+</style>
+<section class="band nl" id="newsletter"><div class="wrap"><div class="nlg">
+  <div>
+    <div class="eyeb">Týdenní přehled</div>
+    <h2>Kyberútoky za celý týden v jednom krátkém e-mailu</h2>
+    <p class="lead2">Každý pátek: koho napadli, jestli máte něco udělat a na jaké podvody si dát pozor. Čtení na dvě minuty.</p>
+    <ul><li>Srozumitelně, bez odborných výrazů</li><li>Krátká část pro firmy o útocích přes dodavatele</li><li>Jeden e-mail týdně, odhlásit se můžete kdykoli</li></ul>
+  </div>
+  <form class="nlf" id="nlform" novalidate>
+    <label for="nlemail" style="font-weight:600">Váš e-mail</label>
+    <div class="nlrow"><input id="nlemail" name="email" type="email" autocomplete="email" placeholder="vas@email.cz" required><button class="gbtn" type="submit">Odebírat</button></div>
+    <p class="nlmsg" id="nlmsg" aria-live="polite"></p>
+    <p class="nlsm">Nejdřív vám přijde potvrzovací e-mail. Adresu použiji jen pro tento přehled a nikomu ji nepředám. Newsletter rozesílá služba Buttondown.</p>
+  </form>
+</div></div></section>
+
 <section class="band prot" id="protect"><div class="wrap">
   <div class="eyeb">Buďte v bezpečí</div>
   <h2>Jak se chránit po úniku dat</h2>
@@ -350,6 +380,18 @@ const PAGE_VERSION='v1.5 · 15. 12. 2026';
 document.querySelectorAll('.tip').forEach(b=>b.addEventListener('click',()=>{const w=b.parentElement;const on=!w.classList.contains('on');w.classList.toggle('on',on);b.setAttribute('aria-expanded',on)}));
 document.addEventListener('click',e=>{if(!e.target.closest('.tipw'))document.querySelectorAll('.tipw.on').forEach(w=>{w.classList.remove('on');w.querySelector('.tip').setAttribute('aria-expanded','false')})});
 });
+</script>
+<script>
+{
+const BD_USER='kyberutokycz',$n=i=>document.getElementById(i);
+$n('nlform').addEventListener('submit',e=>{e.preventDefault();const em=$n('nlemail').value.trim();
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){$n('nlmsg').textContent='Zadejte prosím platný e-mail.';return}
+  const btn=$n('nlform').querySelector('button');btn.disabled=true;$n('nlmsg').textContent='Odesílám…';
+  fetch('https://buttondown.com/api/emails/embed-subscribe/'+BD_USER,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:em,embed:'1'})})
+   .then(()=>{$n('nlform').querySelector('.nlrow').style.display='none';$n('nlform').querySelector('label').style.display='none';$n('nlmsg').innerHTML='<b>Skoro hotovo.</b> Zkontrolujte svou schránku a klikněte na odkaz v potvrzovacím e-mailu. Nic nepřišlo? Podívejte se do spamu.';$n('nlemail').value=''})
+   .catch(()=>{$n('nlmsg').textContent='Něco se nepovedlo. Zkuste to prosím za chvíli znovu.'})
+   .finally(()=>{btn.disabled=false})});
+}
 </script>
 </body>
 </html>
