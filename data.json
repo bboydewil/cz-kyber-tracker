@@ -132,8 +132,12 @@
    "vec": [
     "Software vulnerability (reported)"
    ],
-   "systems": "Podle vlády už fungují všechny systémy důležité pro veřejnost: evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy, Portál občana a eDoklady. Úřady v Praze v pondělí 14. 12. potvrdily, že vše zase funguje. Stav k pátku 18. 12.: podle ČTK dál nefungují weby ministerstva, policie a hasičů ani e-mail ministerstva a jeho připojení k internetu. Úplná obnova vnitřních systémů potrvá podle ministra Metnara týdny až jednotky měsíců. Ministerstvo kontroluje a čistí 3 500 počítačů. Útok podle ministerstva zničil jeho vnitřní síť. Náměstek Lukáš Klučka uvedl, že plán obnovy je připravený a ministerstvo staví úplně nové prostředí. S odstraňováním následků pomáhá od začátku armáda. Vláda ve 21. 12. schválila pomoc až 70 vojáků: mají pomáhat s technickou podporou, stabilizací informační infrastruktury ministerstva a vyšetřováním příčin útoku, zatím do konce března 2027. Cizinecká agenda dál běží v krizovém režimu a její e-mail ani datová schránka pro pobytové záležitosti nefungují. Pro naléhavé případy, třeba cestovní doklady, funguje od pondělí 14. 12. krizové pracoviště v Praze na Chodově (ulice Cigánkova). Kapacitu má velmi omezenou, proto tam choďte jen s věcmi, které nepočkají: s výjezdním příkazem nebo překlenovacím štítkem kvůli nutné cestě a s žádostí o pobyt dítěte narozeného v Česku, kterému brzy končí 60denní lhůta. Krizová pracoviště jen pro naléhavé případy fungují v Praze, Brně a Plzni, další kraje se mají postupně přidávat. Cizincům teď neběží lhůty u žádostí, které musí podat osobně na úřadě; podat je mohou později. Novinky ministerstvo zveřejňuje hlavně na facebooku Informačního portálu pro cizince. Výpadek zasáhl i Ubyport, systém, ve kterém ubytovatelé hlásí zahraniční hosty. Podle policie má znovu běžet nejpozději v pátek 18. 12. v poledne (obnovení zatím nemám potvrzené). Do obnovení mají ubytovatelé počkat a neposílat hlášení na papíře ani datovou schránkou. Krizové linky pro cizince: 950 819 311 (běžné pobyty) a 950 819 322 (dočasná ochrana), v provozu pondělí až čtvrtek 8:00–16:00 a pátek 8:00–14:00. Podání jde poslat poštou nebo podat osobně na pracovištích na Letné a v Centrotexu (náměstí Hrdinů). Informační linka ministerstva: 974 849 788.",
+   "systems": "Podle vlády už fungují všechny systémy důležité pro veřejnost: evidence obyvatel, vydávání občanských a řidičských průkazů a pasů, Czech Pointy, justiční systémy, Portál občana a eDoklady. Úřady v Praze v pondělí 14. 12. potvrdily, že vše zase funguje. Stav k pátku 18. 12.: podle ČTK dál nefungují weby ministerstva, policie a hasičů ani e-mail ministerstva a jeho připojení k internetu. Úplná obnova vnitřních systémů potrvá podle ministra Metnara týdny až jednotky měsíců. Ministerstvo kontroluje a čistí 3 500 počítačů. Útok podle ministerstva zničil jeho vnitřní síť. Náměstek Lukáš Klučka uvedl, že plán obnovy je připravený a ministerstvo staví úplně nové prostředí. S odstraňováním následků pomáhá od začátku armáda. Vláda ve 21. 12. schválila pomoc až 70 vojáků: mají pomáhat s technickou podporou, stabilizací informační infrastruktury ministerstva a vyšetřováním příčin útoku, zatím do konce března 2027. Cizinecká agenda dál běží v krizovém režimu a její e-mail ani datová schránka pro pobytové záležitosti nefungují. Pro naléhavé případy, třeba cestovní doklady, funguje od pondělí 14. 12. krizové pracoviště v Praze na Chodově (ulice Cigánkova). Kapacitu má velmi omezenou, proto tam choďte jen s věcmi, které nepočkají: s výjezdním příkazem nebo překlenovacím štítkem kvůli nutné cestě a s žádostí o pobyt dítěte narozeného v Česku, kterému brzy končí 60denní lhůta. Krizová pracoviště jen pro naléhavé případy fungují v Praze, Brně a Plzni, další kraje se mají postupně přidávat. Cizincům teď neběží lhůty u žádostí, které musí podat osobně na úřadě; podat je mohou později. Novinky ministerstvo zveřejňuje hlavně na facebooku Informačního portálu pro cizince. Výpadek zasáhl i Ubyport, systém, ve kterém ubytovatelé hlásí zahraniční hosty. Podle policie má znovu běžet nejpozději v pátek 18. 12. v poledne (obnovení zatím nemám potvrzené). Do obnovení mají ubytovatelé počkat a neposílat hlášení na papíře ani datovou schránkou. Krizové linky pro cizince: 950 819 311 (běžné pobyty) a 950 819 322 (dočasná ochrana), v provozu pondělí až čtvrtek 8:00–16:00 a pátek 8:00–14:00. Podání jde poslat poštou nebo podat osobně na pracovištích na Letné a v Centrotexu (náměstí Hrdinů). Informační linka ministerstva: 974 849 788. Stav k 23. 12.: telefonní linky pro cizince dnes fungují jen do 12:00 a od 24. 12. do 3. 1. 2027 nebudou v provozu.",
    "src": [
+    [
+     "Ministerstvo vnitra: krizová pracoviště pro cizince (23. 12.)",
+     "https://mv.gov.cz/_vypadek/krizova-pracoviste-pro-cizince.html"
+    ],
     [
      "ČTK: Vláda schválila pomoc až 70 vojáků ministerstvu vnitra (21. 12.)",
      "https://www.ceskenoviny.cz/zpravy/2916493"
@@ -161,10 +165,6 @@
     [
      "Novinykraje.cz, 16. 12. (omezení pro cizince)",
      "https://www.novinykraje.cz/2026/12/16/urady-po-kybernetickem-utoku-obnovily-vetsinu-sluzeb-cizinecka-agenda-zustava-omezena"
-    ],
-    [
-     "ČT24, 15. 12. (možný únik dat)",
-     "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-utery-15-prosince-380498"
     ]
    ]
   },
@@ -871,7 +871,7 @@
    ]
   }
  ],
- "updated": "2026-12-22T11:50:00+01:00",
+ "updated": "2026-12-23T11:45:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -988,6 +988,10 @@
   {
    "d": "2026-12-23",
    "t": "02:54 – Doplněn únik dat zákazníků e-shopu MK Lůžkoviny přes dodavatele IT služeb (18. 12.)."
+  },
+  {
+   "d": "2026-12-23",
+   "t": "11:45 – Ministerstvo vnitra: telefonní linky pro cizince dnes fungují jen do 12:00 a od 24. 12. do 3. 1. nebudou v provozu. Žádný nový incident nenalezen; ransomware.live a Lupa.cz z tohoto prostředí nebyly dostupné."
   }
  ],
  "gov": [
