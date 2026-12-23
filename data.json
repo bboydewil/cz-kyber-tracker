@@ -42,6 +42,31 @@
    ]
   },
   {
+   "id": "mkluzkoviny",
+   "org": "MK Lůžkoviny (e-shop)",
+   "sector": "Obchod a e-shopy",
+   "detected": "2026-12-18",
+   "disclosed": "2026-12-22",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "V pátek 18. 12. útočník napadl externí firmu, která e-shopu MK Lůžkoviny dodává IT služby. Přes ni se dostal k údajům zákazníků. E-shop provozuje společnost M&K Home Textile.",
+   "affected": "Zákazníci e-shopu (počet neuveden)",
+   "n": 0,
+   "data": "Jméno, adresa, e-mail, telefon a podrobná historie objednávek. U některých zákazníků i číslo bankovního účtu, pokud platili převodem nebo ho uvedli při reklamaci či vrácení zboží. Celá čísla platebních karet e-shop podle svého vyjádření neukládá.",
+   "actor": "Neznámý.",
+   "cause": "Útok na externího dodavatele IT služeb. Jeho jméno ani způsob, jakým se útočník dostal dovnitř, nejsou uvedené.",
+   "vec": [
+    "Third-party supplier"
+   ],
+   "systems": "E-shop funguje. Přístup útočníka firma podle svého vyjádření krátce po odhalení zablokovala. Incident nahlásila ÚOOÚ a informovala banky a platební brány. Varuje před falešnými zprávami o doplatku za zásilku nebo vrácení peněz.",
+   "src": [
+    [
+     "E15, 22. 12.",
+     "https://www.e15.cz/finexpert/banky-a-ucty/velky-cesky-e-shop-celil-utoku-hackeru-unikla-jmena-adresy-i-cisla-bankovnich-uctu-1438365"
+    ]
+   ]
+  },
+  {
    "id": "orlen",
    "org": "Orlen Unipetrol (paliva, čerpací stanice ORLEN)",
    "sector": "Energetika a paliva",
@@ -959,6 +984,10 @@
   {
    "d": "2026-12-23",
    "t": "02:49 – Doplněn útok na Fio banku (21. 12.): podvodné platby z účtů zhruba 30 klientů, čtyři z nich z Česka, škoda asi 500 tisíc eur. Banka peníze vrací."
+  },
+  {
+   "d": "2026-12-23",
+   "t": "02:54 – Doplněn únik dat zákazníků e-shopu MK Lůžkoviny přes dodavatele IT služeb (18. 12.)."
   }
  ],
  "gov": [
