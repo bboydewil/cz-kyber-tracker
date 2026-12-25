@@ -1,6 +1,95 @@
 {
  "incidents": [
   {
+   "id": "muziker",
+   "org": "Muziker (e-shop s hudebními nástroji)",
+   "sector": "Obchod a e-shopy",
+   "detected": "2026-12-17",
+   "disclosed": "2026-12-21",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Do systémů slovenského prodejce hudebních nástrojů Muziker, který prodává i v Česku, se 17. 12. dostal neznámý útočník a získal přístup k části údajů zákazníků. Firma zákazníky informovala e-mailem.",
+   "affected": "Část zákazníků (počet neuveden), včetně zákazníků z Česka",
+   "n": 0,
+   "data": "Jméno, e-mail, telefon, doručovací adresa a údaje o objednávkách. Také čísla bankovních účtů, pokud je zákazník uvedl při reklamaci nebo vrácení peněz, firemní údaje a komunikace se zákaznickou podporou. Útočník mohl vidět i SMS s PIN kódy k vyzvednutí zásilek; ty firma změnila. Hesla jsou uložená v nečitelné podobě, celá čísla karet firma neukládá.",
+   "actor": "Neznámý.",
+   "cause": "Způsob, jakým se útočník dostal dovnitř, firma nezveřejnila.",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "E-shop funguje. Firma přístup zablokovala a všechny zákazníky odhlásila z účtů.",
+   "watch": "Změňte si heslo k účtu Muziker a všude, kde jste použili stejné. Pozor na falešné zprávy o vrácení peněz nebo doručení zásilky.",
+   "src": [
+    [
+     "Deník, 23. 12.",
+     "https://www.denik.cz/cesko/ikea-muziker-heureka-hackeri-zautocili-na-e-shopy-unikla-data-zakazniku/"
+    ],
+    [
+     "TASR, 22. 12.",
+     "https://www.teraz.sk/slovensko/obchod-muziker-sa-stal-17-decembra-ter/1017470-clanok.html"
+    ],
+    [
+     "Touchit.sk",
+     "https://touchit.sk/muziker-unik-udajov-december-2026/957883/"
+    ]
+   ]
+  },
+  {
+   "id": "heureka",
+   "org": "Heureka Group (systémy pro e-shopy, Marketplace)",
+   "sector": "Obchod a e-shopy",
+   "detected": "2026-12-18",
+   "disclosed": "2026-12-23",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Heureka Group oznámila, že 18. 12. zaznamenala neoprávněný přístup do části systémů, které slouží internetovým obchodům. Útok podle firmy zastavila v noci z 18. na 19. 12. Zasaženo bylo omezené množství e-shopů.",
+   "affected": "Omezený počet e-shopů (nejmenovaných)",
+   "n": 0,
+   "data": "Firma neuvedla, jaké údaje byly zasaženy. Podle ní nedošlo ke ztrátě peněz.",
+   "actor": "Neznámý.",
+   "cause": "Způsob průniku firma nezveřejnila, cestu přístupu podle svého vyjádření zablokovala. Ve stejný den (18. 12.) napadl útočník i dodavatele IT služeb e-shopu MK Lůžkoviny; zda spolu útoky souvisejí, není známo.",
+   "vec": [
+    "Third-party supplier"
+   ],
+   "systems": "Službu Marketplace musela firma kvůli útoku vypnout, už je znovu spuštěná.",
+   "src": [
+    [
+     "Deník, 23. 12.",
+     "https://www.denik.cz/cesko/ikea-muziker-heureka-hackeri-zautocili-na-e-shopy-unikla-data-zakazniku/"
+    ]
+   ]
+  },
+  {
+   "id": "ikea-cz",
+   "org": "IKEA Česká republika (přes poskytovatele recenzí)",
+   "sector": "Obchod a e-shopy",
+   "detected": "",
+   "disclosed": "2026-12-23",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "IKEA upozornila zákazníky, že u externí firmy, která na jejím webu spravuje hodnocení a recenze produktů, došlo k úniku dat. Týká se lidí, kteří psali recenze v roce 2024 nebo dříve.",
+   "affected": "Autoři recenzí z roku 2024 a dříve (počet neuveden)",
+   "n": 0,
+   "data": "Jméno nebo přezdívka, e-mail a údaje o objednávce.",
+   "actor": "Neznámý.",
+   "cause": "Únik u externího poskytovatele recenzí. Česká IKEA ho nejmenovala; v Austrálii IKEA stejný únik přiřadila firmě Yotpo, jejíž napadení zasáhlo stovky e-shopů po celém světě.",
+   "vec": [
+    "Third-party supplier"
+   ],
+   "systems": "Obchody i e-shop IKEA fungují. Zneužití dat firma zatím nezaznamenala, dotčené zákazníky informovala e-mailem.",
+   "watch": "Falešné e-maily o objednávkách nebo recenzích, které mohou obsahovat skutečné údaje o nákupu.",
+   "src": [
+    [
+     "Deník, 23. 12.",
+     "https://www.denik.cz/cesko/ikea-muziker-heureka-hackeri-zautocili-na-e-shopy-unikla-data-zakazniku/"
+    ],
+    [
+     "SmartCompany (IKEA Austrálie a Yotpo)",
+     "https://www.smartcompany.com.au/information-technology/ikea-australia-kmart-david-jones-yotpo-cyber-breach/"
+    ]
+   ]
+  },
+  {
    "id": "fio",
    "org": "Fio banka",
    "sector": "Finance",
@@ -871,7 +960,7 @@
    ]
   }
  ],
- "updated": "2026-12-24T11:50:00+01:00",
+ "updated": "2026-12-25T06:30:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -992,6 +1081,10 @@
   {
    "d": "2026-12-23",
    "t": "11:45 – Ministerstvo vnitra: telefonní linky pro cizince dnes fungují jen do 12:00 a od 24. 12. do 3. 1. nebudou v provozu. Žádný nový incident nenalezen; ransomware.live a Lupa.cz z tohoto prostředí nebyly dostupné."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "06:30 – Doplněny tři útoky z minulého týdne, které v přehledu chyběly: e-shop Muziker (17. 12., údaje zákazníků včetně čísel účtů z reklamací), Heureka Group (18. 12., systémy pro e-shopy, Marketplace byl dočasně vypnutý) a IKEA (únik u poskytovatele recenzí)."
   }
  ],
  "gov": [
