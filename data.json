@@ -1,6 +1,150 @@
 {
  "incidents": [
   {
+   "detected": "2026-12-25",
+   "n": 0,
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "actor": "Neznámý.",
+   "id": "jtbanka",
+   "org": "J&T Banka (internetové a mobilní bankovnictví)",
+   "sector": "Finance",
+   "disclosed": "2026-12-27",
+   "status": "down",
+   "conf": "Potvrzeno",
+   "sum": "J&T Banka je podle svého sdělení od 25. 12. pod kybernetickými útoky. Preventivně omezila internetové a mobilní bankovnictví všem klientům v Česku a na Slovensku a zastavila odchozí platby. Banka potvrdila neoprávněný přístup k osobním údajům části klientů.",
+   "affected": "Až asi 120 tisíc klientů je bez bankovnictví; počet lidí s uniklými údaji zatím není znám",
+   "data": "Banka potvrdila neoprávněný přístup k osobním údajům některých klientů. Které údaje to jsou a kolika lidí se týkají, ještě prověřuje. Klienty chce informovat, až rozsah zjistí.",
+   "systems": "27. 12.: Internetové a mobilní bankovnictví je omezené a odchozí platby se nezpracovávají. Platební karty a bankomaty fungují. Banka službu obnoví postupně, až to bude bezpečné; termín neuvedla. Podle banky klienti o peníze nepřišli.",
+   "watch": "Buďte opatrní při neobvyklých telefonátech, e-mailech a SMS. Nikomu nesdělujte přihlašovací ani autorizační kódy a nepotvrzujte platby, které jste nezadali.",
+   "src": [
+    [
+     "Lupa.cz, 27. 12.",
+     "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-data-zakazniku/"
+    ],
+    [
+     "Deník, 27. 12.",
+     "https://www.denik.cz/cesko/ceska-banka-celi-kyberutokum-online-sluzby-omezil-i-dalsi-bankovni-dum/"
+    ],
+    [
+     "Cnews.cz",
+     "https://www.cnews.cz/clanky/po-fio-bance-celi-kyberutoku-i-dalsi-dve-ceske-banky-obe-jsou-mimo-provoz-na-co-si-ted-dat-pozor/"
+    ],
+    [
+     "Aktu.news, 28. 12.",
+     "https://www.aktu.news/ceske-banky-celi-vlne-kyberutoku-j-t-banka-vypnula-bankovnictvi-vsem-klientum-hackeri-se-dostali-k-osobnim-udajum"
+    ]
+   ]
+  },
+  {
+   "detected": "2026-12-23",
+   "n": 0,
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "actor": "Neznámý.",
+   "id": "patria",
+   "org": "Patria Finance (skupina ČSOB)",
+   "sector": "Finance",
+   "disclosed": "2026-12-23",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "Patria Finance oznámila 23. 12., že útočníci získali přihlašovací jména části klientů do aplikací WebTrader a mobilní aplikace. Útok podle skupiny ČSOB zastavila hned po odhalení.",
+   "affected": "Část klientů (počet neuveden)",
+   "data": "Přihlašovací jména klientů. Firma uvádí, že samotné jméno k účtům ani investicím přístup nedává a že hesla ani vícefázové ověření útočníci nezlomili.",
+   "systems": "Zasažené klienty firma kontaktuje. Doporučuje změnit heslo i přihlašovací jméno.",
+   "watch": "Nepotvrzujte SMS kód ani přihlášení mobilním klíčem, které jste sami nevyvolali, a hned kontaktujte Patrii.",
+   "src": [
+    [
+     "Novinky.cz, 23. 12.",
+     "https://novinky.cz/clanek/ekonomika-utocnici-ukradli-prihlasovaci-udaje-klientu-patria-finance-40615343"
+    ],
+    [
+     "Cnews.cz",
+     "https://www.cnews.cz/clanky/po-fio-bance-celi-kyberutoku-i-dalsi-dve-ceske-banky-obe-jsou-mimo-provoz-na-co-si-ted-dat-pozor/"
+    ]
+   ]
+  },
+  {
+   "detected": "2026-12-19",
+   "n": 0,
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "actor": "Neznámý.",
+   "id": "roklen360",
+   "org": "Roklen360 (investiční platforma)",
+   "sector": "Finance",
+   "disclosed": "2026-12-19",
+   "status": "unclear",
+   "conf": "Potvrzeno",
+   "sum": "Roklen360 po bezpečnostním incidentu 19. 12. odpojila aplikace pro klienty. Prověřuje, jestli neunikla jména, e-maily, telefony a přihlašovací údaje.",
+   "affected": "Klienti (počet neuveden); únik zatím není potvrzen",
+   "data": "Možný únik jmen, e-mailů, telefonních čísel a přihlašovacích údajů. Firma uvádí, že hesla jsou uložená v zašifrované podobě.",
+   "systems": "19. 12.: Aplikace pro klienty byly odpojeny. Jestli už fungují, zdroje neuvádějí.",
+   "src": [
+    [
+     "Cnews.cz",
+     "https://www.cnews.cz/clanky/po-fio-bance-celi-kyberutoku-i-dalsi-dve-ceske-banky-obe-jsou-mimo-provoz-na-co-si-ted-dat-pozor/"
+    ]
+   ]
+  },
+  {
+   "detected": "2026-12-26",
+   "n": 0,
+   "cause": "Útočník se dostal do systému dodavatele, ne do systémů Zásilkovny.",
+   "vec": [
+    "Third-party supplier"
+   ],
+   "actor": "Neznámý.",
+   "id": "zasilkovna",
+   "org": "Zásilkovna (Packeta), přes zahraničního dodavatele",
+   "sector": "Doprava a logistika",
+   "disclosed": "2026-12-26",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "U světového dodavatele společnosti Packeta, které patří Zásilkovna, došlo k neoprávněnému přístupu do systému technické podpory pro vyzvedávání zásilek ze Z-Boxů. Firma přístup hned zablokovala.",
+   "affected": "Zhruba 0,1 % zásilek; počet lidí neuveden",
+   "data": "U části zákazníků jména, telefony, e-maily a čísla zásilek. Hesla, platební údaje, adresy bydliště a kódy k vyzvednutí zásilky v systému nebyly.",
+   "systems": "Služby Zásilkovny běží bez přerušení. Podle firmy její vlastní systémy zasažené nebyly. Zasažené lidi kontaktovala, incident nahlásila úřadům a šetří ho s dodavatelem.",
+   "watch": "Pozor na podvodné zprávy v názvu Zásilkovny. Neklikejte na odkazy v nečekaných zprávách; firma píše jen z adres zasilkovna.cz nebo packeta.com.",
+   "src": [
+    [
+     "Lupa.cz",
+     "https://lupa.cz/aktuality/zasilkovna-hlasi-unik-zakaznickych-udaju-podvodnici-mohou-znat-jmena-e-maily-i-telefony"
+    ]
+   ]
+  },
+  {
+   "detected": "",
+   "n": 0,
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "actor": "Memory Hole (tvrzení).",
+   "id": "agerit",
+   "org": "Agerit s.r.o.",
+   "sector": "IT služby",
+   "disclosed": "2026-12-27",
+   "status": "unclear",
+   "conf": "Pouze tvrzení útočníků",
+   "sum": "Skupina Memory Hole uvedla firmu na svém webu pro vydírání. Firma se veřejně nevyjádřila.",
+   "affected": "Neznámý",
+   "data": "Neznámé (tvrzení útočníků).",
+   "systems": "Neznámé.",
+   "src": [
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/map/CZ"
+    ]
+   ]
+  },
+  {
    "id": "muziker",
    "org": "Muziker (e-shop s hudebními nástroji)",
    "sector": "Obchod a e-shopy",
@@ -960,7 +1104,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T11:42:00+01:00",
+ "updated": "2026-12-28T11:50:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -1085,6 +1229,10 @@
   {
    "d": "2026-12-25",
    "t": "06:30 – Doplněny tři útoky z minulého týdne, které v přehledu chyběly: e-shop Muziker (17. 12., údaje zákazníků včetně čísel účtů z reklamací), Heureka Group (18. 12., systémy pro e-shopy, Marketplace byl dočasně vypnutý) a IKEA (únik u poskytovatele recenzí)."
+  },
+  {
+   "d": "2026-12-28",
+   "t": "11:50 – Doplněno pět nových případů: J&T Banka (od 25. 12. omezené bankovnictví, potvrzený neoprávněný přístup k osobním údajům), Patria Finance (23. 12., přihlašovací jména klientů), Roklen360 (19. 12., odpojené aplikace), Zásilkovna (26. 12., únik u dodavatele) a tvrzení skupiny Memory Hole o firmě Agerit. Penta Bank má od 22. 12. vypnuté bankovnictví, ale útok nepotvrdila, proto ji zatím neuvádím."
   }
  ],
  "gov": [
