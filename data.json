@@ -7,8 +7,8 @@
    "detected": "2026-12-20",
    "disclosed": "2026-12-28",
    "status": "operating",
-   "conf": "Potvrzeno",
-   "sum": "GoOut e-mailem upozornil uživatele, že se útočník v neděli 20. 12. dostal do jeho cloudového systému přes zranitelný kód webu goout.net. Ticketportal.cz se to podle firmy netýká.",
+   "conf": "Podezření na útok",
+   "sum": "Uživatelům GoOut přišel e-mail, podle kterého se útočník v neděli 20. 12. dostal do cloudového systému přes zranitelný kód webu goout.net. Ticketportal.cz se to podle e-mailu netýká. GoOut únik zatím veřejně nepotvrdil a média o něm nepíšou.",
    "affected": "Uživatelé účtů na goout.net (počet neuveden)",
    "n": 0,
    "data": "Jména, příjmení, e-maily a hashe hesel (hesla v zašifrované podobě). Krátká nebo běžná hesla může útočník uhodnout. Platební údaje podle firmy neunikly.",
@@ -18,10 +18,10 @@
     "Software vulnerability"
    ],
    "systems": "Web i prodej vstupenek fungují.",
-   "watch": "Změňte si heslo na GoOut a všude, kde jste použili stejné, a zapněte dvoufázové ověření. Pozor na podvodné e-maily, které se tváří jako zprávy od GoOut; přihlašujte se jen přes adresu zadanou ručně nebo ze záložek.",
+   "watch": "Na odkazy v e-mailech o úniku neklikejte. Otevřete goout.net sami a změňte si heslo tam i všude, kde jste použili stejné. Zapněte dvoufázové ověření.",
    "src": [
     [
-     "Oznámení GoOut uživatelům (e-mail, 28. 12.)",
+     "E-mail zaslaný uživatelům GoOut, 28. 12. (zatím bez veřejného potvrzení)",
      "https://goout.net/"
     ]
    ]
@@ -1130,7 +1130,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T01:00:00+01:00",
+ "updated": "2026-12-29T02:05:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -1263,6 +1263,10 @@
   {
    "d": "2026-12-29",
    "t": "01:00 – Doplněn GoOut: útok z 20. 12. přes zranitelný kód webu goout.net, unikla jména, e-maily a hashe hesel. Firma doporučuje změnit heslo."
+  },
+  {
+   "d": "2026-12-29",
+   "t": "02:05 – GoOut přeřazen na „Podezření na útok“: jediným zdrojem je zatím e-mail uživatelům, firma ani média únik veřejně nepotvrdili."
   }
  ],
  "gov": [
