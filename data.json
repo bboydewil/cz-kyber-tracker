@@ -1,6 +1,31 @@
 {
  "incidents": [
   {
+   "id": "agile",
+   "org": "AGILE (agilevm.cz)",
+   "sector": "Neuvedeno",
+   "detected": "",
+   "disclosed": "2026-12-25",
+   "status": "unclear",
+   "conf": "Pouze tvrzení útočníků",
+   "sum": "Skupina The Gentlemen uvedla firmu AGILE na svém webu pro vydírání. Firma se veřejně nevyjádřila. Jde jen o tvrzení útočníků.",
+   "affected": "Neznámý",
+   "n": 0,
+   "data": "Neznámé (tvrzení útočníků).",
+   "actor": "The Gentlemen (tvrzení).",
+   "cause": "",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Neznámé.",
+   "src": [
+    [
+     "ransomware.live (CZ)",
+     "https://www.ransomware.live/map/CZ"
+    ]
+   ]
+  },
+  {
    "id": "goout",
    "org": "GoOut (vstupenky a program akcí, goout.net)",
    "sector": "Obchod a e-shopy",
@@ -1130,7 +1155,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T02:05:00+01:00",
+ "updated": "2026-12-29T11:45:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -1267,6 +1292,10 @@
   {
    "d": "2026-12-29",
    "t": "02:05 – GoOut přeřazen na „Podezření na útok“: jediným zdrojem je zatím e-mail uživatelům, firma ani média únik veřejně nepotvrdili."
+  },
+  {
+   "d": "2026-12-29",
+   "t": "11:45 – Doplněno tvrzení skupiny The Gentlemen o firmě AGILE (25. 12.). Firma se zatím nevyjádřila. Stav J&T Banky beze změny: bankovnictví je stále omezené."
   }
  ],
  "gov": [
