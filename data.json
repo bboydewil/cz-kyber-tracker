@@ -1,6 +1,32 @@
 {
  "incidents": [
   {
+   "id": "goout",
+   "org": "GoOut (vstupenky a program akcí, goout.net)",
+   "sector": "Obchod a e-shopy",
+   "detected": "2026-12-20",
+   "disclosed": "2026-12-28",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "sum": "GoOut e-mailem upozornil uživatele, že se útočník v neděli 20. 12. dostal do jeho cloudového systému přes zranitelný kód webu goout.net. Ticketportal.cz se to podle firmy netýká.",
+   "affected": "Uživatelé účtů na goout.net (počet neuveden)",
+   "n": 0,
+   "data": "Jména, příjmení, e-maily a hashe hesel (hesla v zašifrované podobě). Krátká nebo běžná hesla může útočník uhodnout. Platební údaje podle firmy neunikly.",
+   "actor": "Neznámý.",
+   "cause": "Útočník zneužil zranitelný kód webu a dostal se do systému v cloudu. Firma kód odstavila, přidala další ochranu a zneplatnila přístupy, které mohl útočník získat. V lednu chce přejít na bezpečnější přihlašování (SSO).",
+   "vec": [
+    "Software vulnerability"
+   ],
+   "systems": "Web i prodej vstupenek fungují.",
+   "watch": "Změňte si heslo na GoOut a všude, kde jste použili stejné, a zapněte dvoufázové ověření. Pozor na podvodné e-maily, které se tváří jako zprávy od GoOut; přihlašujte se jen přes adresu zadanou ručně nebo ze záložek.",
+   "src": [
+    [
+     "Oznámení GoOut uživatelům (e-mail, 28. 12.)",
+     "https://goout.net/"
+    ]
+   ]
+  },
+  {
    "detected": "2026-12-25",
    "n": 0,
    "cause": "",
@@ -1104,7 +1130,7 @@
    ]
   }
  ],
- "updated": "2026-12-28T11:50:00+01:00",
+ "updated": "2026-12-29T01:00:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -1233,6 +1259,10 @@
   {
    "d": "2026-12-28",
    "t": "11:50 – Doplněno pět nových případů: J&T Banka (od 25. 12. omezené bankovnictví, potvrzený neoprávněný přístup k osobním údajům), Patria Finance (23. 12., přihlašovací jména klientů), Roklen360 (19. 12., odpojené aplikace), Zásilkovna (26. 12., únik u dodavatele) a tvrzení skupiny Memory Hole o firmě Agerit. Penta Bank má od 22. 12. vypnuté bankovnictví, ale útok nepotvrdila, proto ji zatím neuvádím."
+  },
+  {
+   "d": "2026-12-29",
+   "t": "01:00 – Doplněn GoOut: útok z 20. 12. přes zranitelný kód webu goout.net, unikla jména, e-maily a hashe hesel. Firma doporučuje změnit heslo."
   }
  ],
  "gov": [
