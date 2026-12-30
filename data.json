@@ -1,6 +1,129 @@
 {
  "incidents": [
   {
+   "id": "donio",
+   "org": "Donio (dárcovský portál), přes dodavatele platební brány",
+   "sector": "Finance",
+   "detected": "2026-12-23",
+   "disclosed": "2026-12-25",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "n": 0,
+   "sum": "Útočník zneužil chybu v přihlašování do portálu dodavatele, který pro Donio zajišťuje platby, a dostal se k přehledům plateb. Útok začal 22. 12. večer, dodavatel ho odhalil a opravil 23. 12. Donio začalo dárce informovat 25. 12.",
+   "affected": "Část dárců (počet neuveden), včetně lidí, kteří dar zahájili, ale nedokončili",
+   "data": "E-mailové adresy, jména, údaje o platbách a část údajů z platebních karet. Celé číslo karty ani CVV kód podle Donio neunikly, kartu tedy není nutné blokovat.",
+   "actor": "Neznámý.",
+   "cause": "Chyba v přihlašování do portálu dodavatele platební brány, kterou Donio nejmenovalo. Web a systémy Donio zasaženy nebyly. Pro firmy: i když vaše systémy jsou v pořádku, data zákazníků mohou uniknout přes portál dodavatele plateb.",
+   "vec": [
+    "Third-party supplier"
+   ],
+   "systems": "Platby fungují normálně, dodavatel neeviduje žádné finanční ztráty.",
+   "watch": "Podvodné zprávy nebo telefonáty, které se vydávají za Donio, banku nebo platební bránu a zmiňují skutečný dar, například nabídka „vrácení peněz“. Nikomu nesdělujte údaje z karty ani kódy.",
+   "src": [
+    [
+     "Novinky.cz",
+     "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-donio-varuje-darce-utocnik-se-dostal-k-udajum-o-jejich-platbach-40615807"
+    ],
+    [
+     "TASR, 28. 12.",
+     "https://www.teraz.sk/slovensko/dodavatel-platieb-donia-celil-utoku/1018495-clanok.html"
+    ],
+    [
+     "E15",
+     "https://www.e15.cz/byznys/doprava-a-logistika/zasilkovne-unikly-udaje-zakazniku-utoky-hlasi-i-darcovsky-web-donio-nebo-prodejce-vstupenek-goout-1438416"
+    ]
+   ]
+  },
+  {
+   "id": "jirkov",
+   "org": "Městská policie Jirkov",
+   "sector": "Státní správa",
+   "detected": "",
+   "disclosed": "2026-12-22",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "n": 0,
+   "sum": "Město Jirkov oznámilo, že se útočník v prosinci dostal na server městské policie, kde se vedla oznámení, evidence přestupků a související dokumentace. Město server odpojilo; ostatní systémy úřadu zasaženy nebyly.",
+   "affected": "Lidé vedení v agendě městské policie (počet neuveden)",
+   "data": "Únik osobních údajů z evidence přestupků a oznámení město nemůže vyloučit. Zneužití dat zatím nic nenaznačuje.",
+   "actor": "Neznámý.",
+   "cause": "Útok byl součástí celosvětové vlny útoků na nově objevenou zranitelnost v softwaru. Město incident nahlásilo úřadu pro ochranu osobních údajů a NÚKIB.",
+   "vec": [
+    "Unpatched software"
+   ],
+   "systems": "Napadený server je odpojený, město funguje normálně.",
+   "watch": "Město varuje před podezřelými zprávami. S dotazy se můžete obrátit na pověřence města na dpo@jirkov.cz.",
+   "src": [
+    [
+     "Chomutovský deník, 22. 12.",
+     "https://chomutovsky.denik.cz/zpravy-region/kyberneticky-utok-mestska-policie-jirkov-napadeni/"
+    ],
+    [
+     "e-Chomutovsko, 22. 12.",
+     "https://e-chomutovsko.cz/zpravy/jirkov/106439-mestska-policie-v-jirkove-celila-kyberutoku-utocnici-pronikli-do-serveru-unik-osobnich-udaju-nelze-vyloucit"
+    ]
+   ]
+  },
+  {
+   "id": "mesta-nemesiis",
+   "org": "Několik českých měst (webové servery s chybou NemesIIS)",
+   "sector": "Samospráva a doprava",
+   "detected": "",
+   "disclosed": "2026-12-21",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "n": 0,
+   "sum": "Několik měst muselo dočasně odstavit webové servery kvůli útokům na kritickou chybu NemesIIS ve webových serverech Windows. Výpadky zasáhly mimo jiné parkovací systémy. Jména měst nebyla zveřejněna.",
+   "affected": "Obyvatelé a řidiči v dotčených městech (města nejmenována)",
+   "data": "U některých napadených serverů mohlo dojít k úniku osobních a technických údajů; potvrzeno to není.",
+   "actor": "Neznámý.",
+   "cause": "Chyba NemesIIS (hodnocení 9,8 z 10) umožňuje spustit škodlivý kód bez přihlášení. Microsoft vydal opravu 8. 12., útoky začaly hned další den. Podle dodavatele softwaru pro městské policie a parkování napadli útočníci polovinu z deseti měst, která opravu včas nenainstalovala. Pro firmy: kritické opravy webových serverů instalujte do několika dní, ne týdnů.",
+   "vec": [
+    "Unpatched software"
+   ],
+   "systems": "Města servery postupně aktualizují a obnovují.",
+   "src": [
+    [
+     "ČTK / České noviny, 21. 12.",
+     "https://www.ceskenoviny.cz/zpravy/kvuli-kyberutokum-odstavilo-v-poslednich-dnech-servery-nekolik-mest-v-cr/2918606"
+    ]
+   ]
+  },
+  {
+   "id": "firefish",
+   "org": "Firefish (půjčky zajištěné bitcoinem)",
+   "sector": "Finance",
+   "detected": "",
+   "disclosed": "2026-12-17",
+   "status": "operating",
+   "conf": "Potvrzeno",
+   "n": 0,
+   "sum": "Česká platforma Firefish oznámila, že útočník získal neoprávněný přístup do části jejích interních systémů a infrastruktury dodavatelů a unikl celý seznam e-mailových adres uživatelů. 22. 12. firma doplnila, že u části uživatelů unikly i další osobní údaje.",
+   "affected": "Všichni uživatelé (e-maily); u části z nich další osobní údaje (počet neuveden)",
+   "data": "E-mailové adresy všech uživatelů. U části uživatelů další osobní údaje, jejichž druh a rozsah se liší; dotčené firma kontaktuje e-mailem. Bitcoiny ani jiné prostředky klientů podle firmy nezmizely.",
+   "actor": "Neznámý.",
+   "cause": "Neoprávněný přístup do interních systémů a infrastruktury třetích stran. Které dodavatele se to týká, firma neuvedla.",
+   "vec": [
+    "Undisclosed"
+   ],
+   "systems": "Platforma funguje. E-maily od Firefish už nebudou obsahovat odkazy ani tlačítka.",
+   "watch": "Podvodné e-maily vydávající se za Firefish. Na odkazy neklikejte, zadávejte adresu firefish.io ručně nebo přes záložku.",
+   "src": [
+    [
+     "Firefish, oznámení",
+     "https://firefish.io/blog/security-update-what-happened-and-what-it-means-for-you"
+    ],
+    [
+     "Coinero.cz",
+     "https://coinero.cz/zpravodajstvi/firefish-unik-emailu"
+    ],
+    [
+     "Kryptomagazín",
+     "https://kryptomagazin.cz/dalsi-unik-dat-firefish-prisel-o-e-maily-uzivatelu-bitcoinerum-ted-hrozi-phishing/"
+    ]
+   ]
+  },
+  {
    "id": "agile",
    "org": "AGILE (agilevm.cz)",
    "sector": "Neuvedeno",
@@ -32,8 +155,8 @@
    "detected": "2026-12-20",
    "disclosed": "2026-12-28",
    "status": "operating",
-   "conf": "Podezření na útok",
-   "sum": "Uživatelům GoOut přišel e-mail, podle kterého se útočník v neděli 20. 12. dostal do cloudového systému přes zranitelný kód webu goout.net. Ticketportal.cz se to podle e-mailu netýká. GoOut únik zatím veřejně nepotvrdil a média o něm nepíšou.",
+   "conf": "Potvrzeno",
+   "sum": "GoOut upozornil uživatele, že se útočník v neděli 20. 12. dostal do cloudového systému přes zranitelný kód webu goout.net. Ticketportal.cz se to podle firmy netýká. Počet dotčených uživatelů firma neuvedla.",
    "affected": "Uživatelé účtů na goout.net (počet neuveden)",
    "n": 0,
    "data": "Jména, příjmení, e-maily a hashe hesel (hesla v zašifrované podobě). Krátká nebo běžná hesla může útočník uhodnout. Platební údaje podle firmy neunikly.",
@@ -46,7 +169,15 @@
    "watch": "Na odkazy v e-mailech o úniku neklikejte. Otevřete goout.net sami a změňte si heslo tam i všude, kde jste použili stejné. Zapněte dvoufázové ověření.",
    "src": [
     [
-     "E-mail zaslaný uživatelům GoOut, 28. 12. (zatím bez veřejného potvrzení)",
+     "Novinky.cz",
+     "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-goout-napadli-hackeri-40615812"
+    ],
+    [
+     "E15",
+     "https://www.e15.cz/byznys/doprava-a-logistika/zasilkovne-unikly-udaje-zakazniku-utoky-hlasi-i-darcovsky-web-donio-nebo-prodejce-vstupenek-goout-1438416"
+    ],
+    [
+     "Oznámení GoOut uživatelům (e-mail, 28. 12.)",
      "https://goout.net/"
     ]
    ]
@@ -65,12 +196,16 @@
    "disclosed": "2026-12-27",
    "status": "down",
    "conf": "Potvrzeno",
-   "sum": "J&T Banka je podle svého sdělení od 25. 12. pod kybernetickými útoky. Preventivně omezila internetové a mobilní bankovnictví všem klientům v Česku a na Slovensku a zastavila odchozí platby. Banka potvrdila neoprávněný přístup k osobním údajům části klientů.",
-   "affected": "Až asi 120 tisíc klientů je bez bankovnictví; počet lidí s uniklými údaji zatím není znám",
+   "sum": "J&T Banka je podle svého sdělení od 25. 12. pod kybernetickými útoky. Preventivně omezila internetové a mobilní bankovnictví všem klientům v Česku a na Slovensku a zastavila odchozí platby. Útočníci se dostali k osobním údajům části klientů a 51 klientům odčerpali z účtů celkem asi 1,3 milionu eur (zhruba 32 milionů Kč). Banka jim peníze vrátila.",
+   "affected": "51 klientů, kterým zmizely peníze (banka je vrátila); až asi 120 tisíc klientů bez bankovnictví; počet lidí s uniklými údaji zatím není znám",
    "data": "Banka potvrdila neoprávněný přístup k osobním údajům některých klientů. Které údaje to jsou a kolika lidí se týkají, ještě prověřuje. Klienty chce informovat, až rozsah zjistí.",
-   "systems": "27. 12.: Internetové a mobilní bankovnictví je omezené a odchozí platby se nezpracovávají. Platební karty a bankomaty fungují. Banka službu obnoví postupně, až to bude bezpečné; termín neuvedla. Podle banky klienti o peníze nepřišli.",
+   "systems": "27. 12.: Internetové a mobilní bankovnictví je omezené a odchozí platby se nezpracovávají. Platební karty a bankomaty fungují. Banka službu obnoví postupně, až to bude bezpečné; termín neuvedla. 28. 12.: Mluvčí banky potvrdil, že asi 51 klientům útočníci odčerpali peníze; banka jim celou částku vrátila, takže finanční újmu podle ní nemá žádný klient.",
    "watch": "Buďte opatrní při neobvyklých telefonátech, e-mailech a SMS. Nikomu nesdělujte přihlašovací ani autorizační kódy a nepotvrzujte platby, které jste nezadali.",
    "src": [
+    [
+     "Seznam Zprávy, 28. 12.",
+     "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-hackeri-ukradli-klientum-j-t-banky-penize-ustav-jim-je-vratil-323890"
+    ],
     [
      "Lupa.cz, 27. 12.",
      "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-data-zakazniku/"
@@ -1155,7 +1290,7 @@
    ]
   }
  ],
- "updated": "2026-12-29T11:45:00+01:00",
+ "updated": "2026-12-30T10:15:00+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -1296,6 +1431,10 @@
   {
    "d": "2026-12-29",
    "t": "11:45 – Doplněno tvrzení skupiny The Gentlemen o firmě AGILE (25. 12.). Firma se zatím nevyjádřila. Stav J&T Banky beze změny: bankovnictví je stále omezené."
+  },
+  {
+   "d": "2026-12-30",
+   "t": "10:15 – Doplněny čtyři případy, které v přehledu chyběly: Donio (únik u dodavatele platební brány), Městská policie Jirkov, několik měst s chybou NemesIIS a Firefish. J&T Banka: útočníci 51 klientům odčerpali asi 32 milionů Kč, banka je vrátila. GoOut potvrzen médii."
   }
  ],
  "gov": [
