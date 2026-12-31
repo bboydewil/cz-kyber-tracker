@@ -194,12 +194,12 @@
    "org": "J&T Banka (internetové a mobilní bankovnictví)",
    "sector": "Finance",
    "disclosed": "2026-12-27",
-   "status": "down",
+   "status": "disrupted",
    "conf": "Potvrzeno",
-   "sum": "J&T Banka je podle svého sdělení od 25. 12. pod kybernetickými útoky. Preventivně omezila internetové a mobilní bankovnictví všem klientům v Česku a na Slovensku a zastavila odchozí platby. Útočníci se dostali k osobním údajům části klientů a 51 klientům odčerpali z účtů celkem asi 1,3 milionu eur (zhruba 32 milionů Kč). Banka jim peníze vrátila.",
+   "sum": "J&T Banka je podle svého sdělení od 25. 12. pod kybernetickými útoky. Preventivně omezila internetové a mobilní bankovnictví všem klientům v Česku a na Slovensku a zastavila odchozí platby (od 30. 12. část služeb běží přes bankéře). Útočníci se dostali k osobním údajům části klientů a 51 klientům odčerpali z účtů celkem asi 1,3 milionu eur (zhruba 32 milionů Kč). Banka jim peníze vrátila.",
    "affected": "51 klientů, kterým zmizely peníze (banka je vrátila); až asi 120 tisíc klientů bez bankovnictví; počet lidí s uniklými údaji zatím není znám",
    "data": "Banka potvrdila neoprávněný přístup k osobním údajům některých klientů. Které údaje to jsou a kolika lidí se týkají, ještě prověřuje. Klienty chce informovat, až rozsah zjistí.",
-   "systems": "27. 12.: Internetové a mobilní bankovnictví je omezené a odchozí platby se nezpracovávají. Platební karty a bankomaty fungují. Banka službu obnoví postupně, až to bude bezpečné; termín neuvedla. 28. 12.: Mluvčí banky potvrdil, že asi 51 klientům útočníci odčerpali peníze; banka jim celou částku vrátila, takže finanční újmu podle ní nemá žádný klient.",
+   "systems": "27. 12.: Internetové a mobilní bankovnictví je omezené a odchozí platby se nezpracovávají. Platební karty a bankomaty fungují. Banka službu obnoví postupně, až to bude bezpečné; termín neuvedla. 28. 12.: Mluvčí banky potvrdil, že asi 51 klientům útočníci odčerpali peníze; banka jim celou částku vrátila, takže finanční újmu podle ní nemá žádný klient. 30. 12.: Banka obnovila odchozí platby, nákup a prodej investic a zakládání vkladů, ale jen přes osobního bankéře nebo klientskou linku, v Česku i na Slovensku. Internetové a mobilní bankovnictví zůstává vypnuté; banka ho chce spustit „v následujících dnech“ po bezpečnostní kontrole.",
    "watch": "Buďte opatrní při neobvyklých telefonátech, e-mailech a SMS. Nikomu nesdělujte přihlašovací ani autorizační kódy a nepotvrzujte platby, které jste nezadali.",
    "src": [
     [
@@ -221,6 +221,14 @@
     [
      "Aktu.news, 28. 12.",
      "https://www.aktu.news/ceske-banky-celi-vlne-kyberutoku-j-t-banka-vypnula-bankovnictvi-vsem-klientum-hackeri-se-dostali-k-osobnim-udajum"
+    ],
+    [
+     "ČTK, 30. 12. (obnova části služeb)",
+     "https://www.ceskenoviny.cz/zpravy/jt-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku/2920731"
+    ],
+    [
+     "E15, 29. 12. (platby přes bankéře)",
+     "https://www.e15.cz/finexpert/banky-a-ucty/j-t-banka-po-kyberutoku-obnovuje-platby-i-obchody-pres-aplikaci-to-ale-zatim-nepujde-1438450"
     ]
    ]
   },
@@ -1290,7 +1298,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T11:42:00+01:00",
+ "updated": "2026-12-31T11:43:11+01:00",
  "log": [
   {
    "d": "2026-12-14",
@@ -1435,6 +1443,10 @@
   {
    "d": "2026-12-30",
    "t": "10:15 – Doplněny čtyři případy, které v přehledu chyběly: Donio (únik u dodavatele platební brány), Městská policie Jirkov, několik měst s chybou NemesIIS a Firefish. J&T Banka: útočníci 51 klientům odčerpali asi 32 milionů Kč, banka je vrátila. GoOut potvrzen médii."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "11:43 – J&T Banka: od 30. 12. znovu fungují odchozí platby, investice a vklady, ale jen přes bankéře nebo klientskou linku. Internetové a mobilní bankovnictví zůstává vypnuté. Stav změněn z „nefunguje“ na „omezeno“."
   }
  ],
  "gov": [
